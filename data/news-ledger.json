@@ -24490,6 +24490,162 @@
       },
       "summary": "合格 Lenovo 預載裝置登入既有 ChatGPT Business 工作區可獲 100 美元，新工作區前 90 天的合格席次每席可獲 100 美元，額度 60 天到期。",
       "from_file": "output/2026/11/29.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Claude Sonnet 4.5 今日退出 Claude API",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "source": "Claude Platform Docs",
+      "company": "Anthropic",
+      "topic": "Claude Sonnet 4.5 retirement from Anthropic-operated Claude API platforms",
+      "fingerprint": "Anthropic|claude-sonnet-4-5-api-retirement|2026-11-30",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "pricing_or_packaging_change",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "既定退役日正式到來，舊模型請求將回傳 404 並需遷移至 Sonnet 5.5"
+      },
+      "summary": "Anthropic 今日停止 claude-sonnet-4-5-20250929，Claude API 呼叫將回傳 404；官方建議遷移到 Claude Sonnet 5.5。",
+      "from_file": "output/2026/11/30.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Claude Opus 4.8 的 Fast mode 今日下線",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
+      "source": "Claude Platform Docs",
+      "company": "Anthropic",
+      "topic": "Claude Opus 4.8 fast mode removal and migration to Opus 5.5",
+      "fingerprint": "Anthropic|opus-4-8-fast-mode-removal|2026-11-30",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "pricing_or_packaging_change",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "Fast mode 正式移除，舊版 speed fast 請求將直接報錯"
+      },
+      "summary": "使用 speed fast 的 Claude Opus 4.8 請求今日起將報錯，Anthropic 要求遷移至支援 Fast mode 的 Opus 5.5。",
+      "from_file": "output/2026/11/30.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Bedrock 終止 Marengo Embed v2.7",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+      "source": "Amazon Bedrock Documentation",
+      "company": "Amazon Web Services / TwelveLabs",
+      "topic": "TwelveLabs Marengo Embed v2.7 end of life on Amazon Bedrock",
+      "fingerprint": "AWS-TwelveLabs|marengo-embed-2-7-bedrock-eol|2026-11-30",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "pricing_or_packaging_change",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "三個 AWS Region 今日正式 EOL，既有應用必須自行切換模型"
+      },
+      "summary": "TwelveLabs Marengo Embed v2.7 今日在三個 AWS Region 到達 EOL，既有 Bedrock 應用需自行更新模型 ID。",
+      "from_file": "output/2026/11/30.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "OpenAI 一口氣關閉三項舊開發服務",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "source": "OpenAI API Documentation",
+      "company": "OpenAI",
+      "topic": "OpenAI Agent Builder Evals platform and reusable prompt objects shutdown",
+      "fingerprint": "OpenAI|agent-builder-evals-prompts-shutdown|2026-11-30",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "pricing_or_packaging_change",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "三項開發服務同日正式關閉，會直接影響既有 agent、eval 與 prompt 工作流"
+      },
+      "summary": "Agent Builder、Evals 平台，以及 v1/prompts 與 reusable prompt objects 今日停止服務，官方已列出各自遷移方向。",
+      "from_file": "output/2026/11/30.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "美國 AI 出口計畫開放「隨案申請」",
+      "url": "https://www.trade.gov/press-release/department-commerce-designates-si-export-packages-announces-next-phase-american-si",
+      "source": "U.S. Department of Commerce",
+      "company": "U.S. Department of Commerce",
+      "topic": "American SI Exports Program on-demand consortium application phase opens",
+      "fingerprint": "US-Commerce|si-exports-on-demand-applications|2026-11-30",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [
+          "official_source",
+          "new_market"
+        ],
+        "note": "今日正式開放非全棧的隨案出口方案申請，並提供政府協調與審查資源"
+      },
+      "summary": "美國商務部今日開放 AI 出口計畫 on-demand 階段，業者可針對具體海外需求申請部分技術棧方案。",
+      "from_file": "output/2026/11/30.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Gemini 4 Argon 優惠價今天到期",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud",
+      "source": "Google Cloud Blog",
+      "company": "Google Cloud",
+      "topic": "Gemini 4 Argon introductory API pricing expiration and standard price increase",
+      "fingerprint": "Google-Cloud|gemini-4-argon-intro-pricing-expiry|2026-11-30",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "pricing_or_packaging_change",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "今天是 2／10 美元入門價最後一天，12 月 1 日 input 與 output 單價同步翻倍"
+      },
+      "summary": "Gemini 4 Argon 每百萬 input／output token 2／10 美元優惠今天到期，12 月 1 日起標準價升至 4／20 美元。",
+      "from_file": "output/2026/11/30.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Copilot Studio 兩款舊模型今日退場",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+      "source": "Microsoft Learn",
+      "company": "Microsoft",
+      "topic": "Copilot Studio GPT-5 Chat EU EFTA and Mistral Medium 3.5 retirement",
+      "fingerprint": "Microsoft|copilot-studio-gpt5-mistral-retirement|2026-11-30",
+      "section": "tools",
+      "reason_picked": {
+        "code": "pricing_or_packaging_change",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "兩個 Copilot Studio 模型今日到達既定退役日，官方已指定替代模型"
+      },
+      "summary": "Copilot Studio 的 EU／EFTA GPT-5 Chat 特例今日結束，Mistral Medium 3.5 也同步退役，分別改用 GPT-6 Luna 與 Mistral Large 4。",
+      "from_file": "output/2026/11/30.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Power Automate 流程設計器移除 Copilot 面板",
+      "url": "https://learn.microsoft.com/en-us/power-platform/important-changes-coming",
+      "source": "Microsoft Learn",
+      "company": "Microsoft",
+      "topic": "Power Automate cloud and agent flow designer Copilot pane retirement",
+      "fingerprint": "Microsoft|power-automate-designer-copilot-retirement|2026-11-30",
+      "section": "tools",
+      "reason_picked": {
+        "code": "pricing_or_packaging_change",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "對話式流程建置功能今日對所有客戶停止，但既有流程內容不受影響"
+      },
+      "summary": "Microsoft 今日移除 cloud flows 與 agent flows 設計器內的 Copilot 面板，既有流程不變，官方建議改走核准 AI 助理的 Power Automate plugin。",
+      "from_file": "output/2026/11/30.md"
     }
   ],
   "reason_picked_schema": {
