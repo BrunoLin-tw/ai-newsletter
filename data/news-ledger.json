@@ -24646,6 +24646,146 @@
       },
       "summary": "Microsoft 今日移除 cloud flows 與 agent flows 設計器內的 Copilot 面板，既有流程不變，官方建議改走核准 AI 助理的 Power Automate plugin。",
       "from_file": "output/2026/11/30.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Clipstral 用 12.4 億參數統一搜尋圖片、影片與文字",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral",
+      "company": "Mistral",
+      "topic": "Clipstral open-weight multimodal embeddings for native-resolution image video and multilingual text retrieval",
+      "fingerprint": "Mistral|clipstral-multimodal-embed-open-weights|2026-12-01",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "12.4 億參數開放權重模型首次統一原生解析度圖片、影片與任意長度多語文字嵌入"
+      },
+      "summary": "Clipstral 將圖片、16 幀影片與任意長度多語文字映射到同一個 1024 維空間，權重與程式碼採 Apache 2.0。",
+      "from_file": "output/2026/12/01.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Granite Docling V2 用小模型完整解析文件版面",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "IBM Granite / Hugging Face",
+      "company": "IBM",
+      "topic": "Granite Docling V2 compact open document conversion models preserving layout tables formulas and reading order",
+      "fingerprint": "IBM|granite-docling-v2-document-conversion|2026-12-01",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "2B 與 500M 開放模型同步發布，500M 版本在單張 GPU 達每秒 18.49 頁"
+      },
+      "summary": "IBM 釋出 2B 與 500M 兩款 Apache 2.0 文件模型，可保留文字、表格、公式、圖片與閱讀順序。",
+      "from_file": "output/2026/12/01.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "OpenAI 主張超級智慧跨越能力門檻前必須先證明安全",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "OpenAI proposes shared superintelligence capability thresholds and demonstrated safeguards before further progress",
+      "fingerprint": "OpenAI|superintelligence-capability-threshold-safeguards|2026-12-01",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "首次提出共同能力門檻與安全證明原則，並披露 9 月曾暫停最強模型訓練與評估"
+      },
+      "summary": "OpenAI 提議動態限制超級智慧相對人類的能力，並要求跨越 successive capability thresholds 前先證明安全措施足夠。",
+      "from_file": "output/2026/12/01.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Apple 讓 Siri AI 直接引用即時新聞",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "source": "Apple Newsroom",
+      "company": "Apple",
+      "topic": "Apple commercial news publisher partnerships integrate real-time reporting into cited Siri AI responses",
+      "fingerprint": "Apple|siri-ai-news-publisher-partnerships|2026-12-01",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source",
+          "new_market"
+        ],
+        "note": "Siri AI 首次以商業合作整合全球大型媒體的歷史與即時報導，並保留來源連結"
+      },
+      "summary": "Apple 與 AP、BBC、CNN、《衛報》、《華盛頓郵報》等媒體合作，把即時新聞整合進 Siri AI 回答並附原始來源。",
+      "from_file": "output/2026/12/01.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "NVIDIA 聯手夥伴在以色列部署逾 20 萬顆 GPU",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "source": "NVIDIA Newsroom",
+      "company": "NVIDIA / Crusoe / Highrise AI / Nebius / SDS AI",
+      "topic": "NVIDIA partners deploy over 200000 Blackwell and Rubin GPUs in Israel AI factories through 2030",
+      "fingerprint": "NVIDIA-Partners|israel-200k-gpu-ai-factories|2026-12-01",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "new_market"
+        ],
+        "note": "逾 20 萬顆 Blackwell 與 Rubin GPU 已開始分階段部署，規模與時程均具體"
+      },
+      "summary": "Crusoe、Highrise AI、Nebius 與 SDS AI 將在以色列部署逾 20 萬顆 NVIDIA GPU，AI factories 分階段上線至 2030 年。",
+      "from_file": "output/2026/12/01.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Google 搜尋紀錄新增不拿去訓練生成式 AI 選項",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google Blog",
+      "company": "Google",
+      "topic": "Google Search Services History control opts future Search Maps and Shopping activity out of generative AI training",
+      "fingerprint": "Google|search-history-generative-ai-training-opt-out|2026-12-01",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "新增獨立控制，讓使用者保留搜尋服務紀錄同時拒絕未來活動用於生成式 AI 訓練"
+      },
+      "summary": "Google 新設定允許保留 Search Services History，但禁止未來 Search、Maps 與 Shopping 活動用於生成式 AI 訓練。",
+      "from_file": "output/2026/12/01.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "AWS Quick Docs 把人與 agent 放進同一份文件協作",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+      "source": "Amazon Web Services",
+      "company": "Amazon Web Services",
+      "topic": "AWS Quick Docs preview combines AI drafting real-time coediting specialist agent review and provenance",
+      "fingerprint": "AWS|quick-docs-agent-collaboration-preview|2026-12-01",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "Quick Docs 預覽版把起草、即時共編、專業 agent 審查與變更來源追蹤整合在同一文件"
+      },
+      "summary": "AWS Quick Docs 可依企業資料起草、多人即時共編，並在留言中呼叫 Quick 或專業 agent 修改及審查內容。",
+      "from_file": "output/2026/12/01.md"
     }
   ],
   "reason_picked_schema": {
