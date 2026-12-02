@@ -24786,6 +24786,126 @@
       },
       "summary": "AWS Quick Docs 可依企業資料起草、多人即時共編，並在留言中呼叫 Quick 或專業 agent 修改及審查內容。",
       "from_file": "output/2026/12/01.md"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ai2 開源 4B 深度研究 Agent DR Tulu 2",
+      "url": "https://allenai.org/blog/dr-tulu2",
+      "source": "allenai.org",
+      "company": "Ai2",
+      "topic": "DR Tulu 2 open 4B deep research agent trained with simulated search environments",
+      "fingerprint": "Ai2|dr-tulu-2-simulated-deep-research-agent|2026-12-02",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "首度公開 4B 模型、DR-Anything 訓練框架、權重與完整基準結果"
+      },
+      "summary": "DR-Tulu2-4B 透過自建模擬搜尋環境進行長程強化學習，在官方測試的 10 項基準中有 9 項領先其他開源深度研究 Agent，模型、程式與資料均已公開。",
+      "from_file": "output/2026/12/02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "AWS 上線 Vera Rubin 與 Rubin GPU 執行個體",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "source": "aws.amazon.com",
+      "company": "Amazon Web Services / NVIDIA",
+      "topic": "EC2 P7 Vera Rubin UltraServers and P7 Rubin instances general availability for AI training and inference",
+      "fingerprint": "AWS-NVIDIA|ec2-p7-verarubin-rubin-ga|2026-12-02",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新一代 Rubin GPU 執行個體正式上線，公布相對前代的運算與頻寬提升"
+      },
+      "summary": "P7-VeraRubin UltraServer 串接 72 顆 NVIDIA Rubin GPU，GPU 運算與記憶體頻寬分別達前代 2.3 倍與 2.4 倍，鎖定超大型 MoE、長上下文推論與模型訓練。",
+      "from_file": "output/2026/12/02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "OpenAI 與 AWS 擴大資安與企業 AI 合作",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "source": "openai.com",
+      "company": "OpenAI / Amazon Web Services",
+      "topic": "OpenAI Cyber models on Amazon Bedrock with credits Continuum integration and joint engineering program",
+      "fingerprint": "OpenAI-AWS|cyber-models-bedrock-joint-engineering|2026-12-02",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "Cyber 模型進入 Bedrock，並新增資安整合、客戶額度與聯合工程團隊"
+      },
+      "summary": "OpenAI Cyber 模型正式進入 Amazon Bedrock，雙方提供最高 2,500 萬美元額度、串接 AWS Continuum，並成立聯合工程計畫協助企業導入正式環境。",
+      "from_file": "output/2026/12/02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "AWS Context 正式 GA，替 Agent 建立企業脈絡圖",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "source": "aws.amazon.com",
+      "company": "Amazon Web Services",
+      "topic": "AWS Context general availability for governed shared enterprise context graphs accessed by AI agents through MCP",
+      "fingerprint": "AWS|context-enterprise-agent-graph-ga|2026-12-02",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "新服務正式 GA，讓跨平台 Agent 以 MCP 共用可治理且可追溯的企業脈絡"
+      },
+      "summary": "AWS Context 連接多種雲端與企業資料源，建立含語意、計算方式與規則的脈絡圖，讓 Agent 透過 MCP 在既有權限下搜尋、查詢並產生可追溯答案。",
+      "from_file": "output/2026/12/02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Google Search Console 開放 AI 搜尋成效數據",
+      "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "source": "blog.google",
+      "company": "Google",
+      "topic": "Search Console reporting for AI Overviews and AI Mode clicks CTR query groups and impression share",
+      "fingerprint": "Google|search-console-ai-search-performance-insights|2026-12-02",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "首次讓網站經營者直接查看 AI 搜尋功能的點擊、點閱率與曝光占比"
+      },
+      "summary": "Google Search Console 開始提供 AI Overviews 與 AI Mode 的點擊、點閱率與曝光資訊，並將陸續加入查詢群組、AI 曝光占比及跨內容格式報表。",
+      "from_file": "output/2026/12/02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Amazon Bedrock Gateway 用智慧路由替 AI 推論省成本",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+      "source": "aws.amazon.com",
+      "company": "Amazon Web Services",
+      "topic": "Amazon Bedrock Gateway centralized model governance and smart routing gated preview",
+      "fingerprint": "AWS|bedrock-gateway-smart-routing-preview|2026-12-02",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "集中治理模型存取與預算，並以智慧路由在早期測試降低 40% 至 50% 推論成本"
+      },
+      "summary": "Bedrock Gateway 預覽版集中管理模型身分、權限、預算、備援與稽核；智慧路由可依任務難度自動選模，官方早期結果顯示成本可降低 40% 至 50%。",
+      "from_file": "output/2026/12/02.md"
     }
   ],
   "reason_picked_schema": {
