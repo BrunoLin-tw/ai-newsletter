@@ -24906,6 +24906,127 @@
       },
       "summary": "Bedrock Gateway 預覽版集中管理模型身分、權限、預算、備援與稽核；智慧路由可依任務難度自動選模，官方早期結果顯示成本可降低 40% 至 50%。",
       "from_file": "output/2026/12/02.md"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Gemini 4 Live 把語音首回應壓到 0.39 秒",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source": "blog.google",
+      "company": "Google",
+      "topic": "Gemini 4 Live and Live Translate low latency real-time audio models with proactive video and 2000 voices",
+      "fingerprint": "Google|gemini-4-live-realtime-audio-translate|2026-12-03",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "正式推出即時語音與翻譯模型，首音延遲降至 0.39 秒並公開評測細節"
+      },
+      "summary": "Google 推出 Gemini 4 Live 與 Live Translate，首音回應較前代快逾 3 倍，加入 2,000 多種聲音、主動視訊與 70 多種語言翻譯。",
+      "from_file": "output/2026/12/03.md"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GLM-5.4 首日登上 Mistral Cloud",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "source": "mistral.ai",
+      "company": "Mistral / Z.ai",
+      "topic": "GLM-5.4 day-zero distribution on Mistral Cloud with Loop Transformer and EU inference",
+      "fingerprint": "Mistral-Z.ai|glm-5-4-mistral-cloud-day-zero|2026-12-03",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source",
+          "new_market",
+          "benchmark_detail"
+        ],
+        "note": "GLM-5.4 當日進入 Mistral 歐洲雲端，補上影像輸入與長 context 的主權 AI 部署選項"
+      },
+      "summary": "Mistral Cloud 上線 GLM-5.4；模型以 Loop Transformer 重複運算 28 層，在不增參數下加深推理，支援影像、100 萬 token context 與 12.8 萬 token 輸出。",
+      "from_file": "output/2026/12/03.md"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "ChatGPT dots 擴至全球 Plus 用戶",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source": "openai.com",
+      "company": "OpenAI",
+      "topic": "ChatGPT dots global Plus rollout and broader proactive assistant plan availability",
+      "fingerprint": "OpenAI|chatgpt-dots-global-plus-rollout|2026-12-03",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "Dots 從原先較高階方案擴至全球 Plus，並新增跨網站結帳與更多通訊入口"
+      },
+      "summary": "OpenAI 將常駐主動式助理 dots 擴至全球 ChatGPT Plus，並涵蓋 Pro、Business 與 Enterprise，可跨郵件、行事曆、Slack、網站與外掛持續工作。",
+      "from_file": "output/2026/12/03.md"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AWS 首度把 Claude 帶進客戶自有資料中心",
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "source": "aboutamazon.com",
+      "company": "Amazon Web Services / Anthropic",
+      "topic": "Claude on-premises through AWS AI Factories and Claude Managed Agents for Amazon Bedrock",
+      "fingerprint": "AWS-Anthropic|claude-on-prem-ai-factories-managed-agents|2026-12-03",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source",
+          "workflow_automation",
+          "new_market"
+        ],
+        "note": "Claude 首次透過 AWS AI Factories 在客戶機房內推論，並新增 AWS 代管的 Agent 服務"
+      },
+      "summary": "AWS 與 Anthropic 擴大合作，讓 Claude 經由 Bedrock 在 AWS AI Factories 內地端執行，並推出 Claude Managed Agents 預覽，服務受監管與資料主權場景。",
+      "from_file": "output/2026/12/03.md"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Meta 限制未標示的寫實 AI 內容曝光",
+      "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+      "source": "about.fb.com",
+      "company": "Meta",
+      "topic": "Meta recommendation restrictions for unlabeled realistic AI-generated content and profiles",
+      "fingerprint": "Meta|unlabeled-realistic-ai-content-recommendation-restrictions|2026-12-03",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "平台即日起以推薦資格作為槓桿，要求寫實 AI 內容與部分發布帳號補上揭露標示"
+      },
+      "summary": "Meta 開始把未標示的寫實 AI 影像、影片與音訊排除於 Instagram 和 Facebook 推薦之外，部分發布這類內容的帳號也會受限。",
+      "from_file": "output/2026/12/03.md"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "CaRi-Heart 獲准在英格蘭 NHS 使用",
+      "url": "https://www.ouh.nhs.uk/news/articles/2516/?page=1&returnlink=%2Fnews%2F",
+      "source": "ouh.nhs.uk",
+      "company": "Oxford University Hospitals / Caristo Diagnostics",
+      "topic": "CaRi-Heart AI cardiac CT inflammation analysis approved for NHS England use",
+      "fingerprint": "OUH-Caristo|cari-heart-nhs-england-approval|2026-12-03",
+      "section": "tools",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "healthcare"
+        ],
+        "note": "NICE 建議將 CaRi-Heart 用於英格蘭心臟 CT 病患，AI 風險預測正式進入 NHS 臨床流程"
+      },
+      "summary": "CaRi-Heart 獲准在英格蘭 NHS 使用，從常規心臟 CT 分析冠狀動脈發炎並預測十年心肌梗塞風險，以便更早介入治療。",
+      "from_file": "output/2026/12/03.md"
     }
   ],
   "reason_picked_schema": {
