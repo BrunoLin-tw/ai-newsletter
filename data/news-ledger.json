@@ -25027,6 +25027,127 @@
       },
       "summary": "CaRi-Heart 獲准在英格蘭 NHS 使用，從常規心臟 CT 分析冠狀動脈發炎並預測十年心肌梗塞風險，以便更早介入治療。",
       "from_file": "output/2026/12/03.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Molmo 3 開源補上 3D 空間理解",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Ai2 / Hugging Face",
+      "company": "Ai2",
+      "topic": "Molmo 3 open vision-language models for 3D scene understanding grounding and embodied reasoning",
+      "fingerprint": "Ai2|molmo-3-open-3d-spatial-vlm|2026-12-04",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "與 12 月 2 日 MolmoWeb 2 不同，本次新發布 4B／8B 3D 空間理解模型及完整資料與程式碼"
+      },
+      "summary": "Ai2 發布 Molmo 3 4B 與 8B 開放模型，整合深度、表面方向、多視角定位、3D grounding 與具身推理，並開放權重、資料與訓練程式碼。",
+      "from_file": "output/2026/12/04.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "MedGemma 2 讓醫療模型原生呼叫工具",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source": "Google Research",
+      "company": "Google",
+      "topic": "MedGemma 2 open medical models with native tool calling FHIR EHR grounding and edge deployment",
+      "fingerprint": "Google|medgemma-2-medical-tool-calling-open-models|2026-12-04",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "healthcare",
+          "benchmark_detail"
+        ],
+        "note": "新一代醫療開放模型正式 GA，首次加入原生工具呼叫、臨床來源 grounding 與行動端部署"
+      },
+      "summary": "Google 推出 MedGemma 2 26B MoE 與 E4B，支援 FHIR／SQL 病歷查詢、臨床計算程式生成與來源引用，量化版可在手機和離線工作站運行。",
+      "from_file": "output/2026/12/04.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "VisionPsy2 把 VLM 壓進 5 億參數級",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Tether AI Research / Hugging Face",
+      "company": "Tether AI Research",
+      "topic": "VisionPsy2 sub-1B open on-device vision-language models with mobile benchmarks",
+      "fingerprint": "Tether-AI-Research|visionpsy2-sub-1b-on-device-vlm|2026-12-04",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "850M 與 490M 開放權重模型同步發布，並提供 Galaxy S26+ 實機延遲與記憶體數據"
+      },
+      "summary": "VisionPsy2 釋出 850M 與 490M 裝置端 VLM；490M 版本在 Galaxy S26+ 使用約 0.8 GB 記憶體、2.9 秒回應，權重採 Apache 2.0。",
+      "from_file": "output/2026/12/04.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "AWS：AI 系統漏洞利用嘗試一季暴增 800%",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+      "source": "Amazon Web Services",
+      "company": "Amazon Web Services",
+      "topic": "AWS MadPot research on AI infrastructure exploit growth MCP poisoning and autonomous intrusion agents",
+      "fingerprint": "AWS|madpot-ai-infrastructure-mcp-threat-research|2026-12-04",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "security_or_incident",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "新公布的一年期蜜罐研究量化 AI 系統攻擊增幅，並首次披露 MCP 污染與 94 步自主入侵觀察"
+      },
+      "summary": "AWS MadPot 研究顯示，AI 系統已成成長最快的攻擊目標，Q1 至 Q3 漏洞利用嘗試增加約 800%，並觀察到疑似自主 Agent 在 12.7 分鐘內完成 94 個入侵動作。",
+      "from_file": "output/2026/12/04.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Salesforce 為企業 Agent 補上獨立身分與共享記憶",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "source": "Salesforce",
+      "company": "Salesforce",
+      "topic": "Salesforce Agent Identity Scoped Access Agent Memory and Context Assembly for third-party AI agents",
+      "fingerprint": "Salesforce|agent-identity-memory-context-infrastructure|2026-12-04",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "Agent Memory 與 Context Assembly 今日 GA，並為跨 Claude、ChatGPT、Copilot、Gemini 的第三方 Agent 提供一致企業脈絡"
+      },
+      "summary": "Salesforce 發布 Agent Identity、Scoped Access 與 Agent Memory；記憶和脈絡能力已 GA，可透過 API、SDK、MCP 供多家 AI 助理使用，身分功能將於 12 月 8 日 GA。",
+      "from_file": "output/2026/12/04.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Meta Muse Charm 把個人 AI Agent 放進口袋",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "source": "Meta",
+      "company": "Meta",
+      "topic": "Muse Charm pocket AI agent hardware retail launch with cameras fingerprint and 5G",
+      "fingerprint": "Meta|muse-charm-pocket-ai-agent-device-launch|2026-12-04",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "new_market"
+        ],
+        "note": "與前一日內容標示政策不同，這是 Meta 首款 Muse 專用硬體正式在美國零售通路開賣"
+      },
+      "summary": "Meta Muse Charm 售價 299 美元，配備 2 吋 OLED、前後相機、指紋感測與 5G，讓使用者直接把購物、預約與追蹤任務交給個人 Muse Agent。",
+      "from_file": "output/2026/12/04.md"
     }
   ],
   "reason_picked_schema": {
