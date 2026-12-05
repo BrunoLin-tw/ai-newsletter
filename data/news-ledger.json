@@ -25148,6 +25148,126 @@
       },
       "summary": "Meta Muse Charm 售價 299 美元，配備 2 吋 OLED、前後相機、指紋感測與 5G，讓使用者直接把購物、預約與追蹤任務交給個人 Muse Agent。",
       "from_file": "output/2026/12/04.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Qwen 4 用 38 億啟用參數塞進原生多模態與百萬上下文",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "company": "Alibaba Qwen / Hugging Face",
+      "topic": "Qwen4-35B-A3B open multimodal MoE with 1M context and day-zero inference support",
+      "fingerprint": "Alibaba-Qwen-Hugging-Face|qwen4-35b-a3b-open-multimodal-moe|2026-12-05",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "正式發布原生多模態 MoE，並提供主流推論框架首日支援"
+      },
+      "summary": "Qwen4-35B-A3B 以約 35B 主參數、3.8B 每 token 啟用參數支援文字、圖片、影片與 100 萬 token，並首日整合 Transformers、llama.cpp、vLLM、SGLang 與 MLX。",
+      "from_file": "output/2026/12/05.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "FLUX 3.1 把 1MP 圖像生成壓到約 3 秒",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "source": "Black Forest Labs",
+      "company": "Black Forest Labs",
+      "topic": "FLUX 3.1 Image fast generation editing masks references and 16MP output",
+      "fingerprint": "Black-Forest-Labs|flux-3-1-fast-image-generation-editing|2026-12-05",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "creative_tools"
+        ],
+        "note": "正式上線 API，速度、價格與精準編輯能力都有明確規格"
+      },
+      "summary": "FLUX 3.1 Image 可在約 3 秒生成 1MP 圖像，支援遮罩、多參考圖、邊界框控制與最高 16MP 輸出，快速模式每張 0.015 美元。",
+      "from_file": "output/2026/12/05.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "OpenAI 以零平台月費進軍加州政府",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/",
+      "source": "OpenAI",
+      "company": "OpenAI / State of California",
+      "topic": "California statewide ChatGPT Enterprise agreement with no platform fee and discounted usage",
+      "fingerprint": "OpenAI-California|chatgpt-enterprise-statewide-government-agreement|2026-12-05",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "new_market"
+        ],
+        "note": "州級採購協議讓地方政府以零平台月費和用量五折導入 ChatGPT Enterprise"
+      },
+      "summary": "加州州與地方機關可透過全州協議使用 ChatGPT Enterprise，免每人每月平台費、用量五折，且沒有最低席次或消費承諾。",
+      "from_file": "output/2026/12/05.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "英王支持十項「以人為本」AI 原則",
+      "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+      "source": "Ditchley Foundation",
+      "company": "Ditchley Foundation / UK Royal Household",
+      "topic": "Dumfries House Principles voluntary human-centred AI governance framework",
+      "fingerprint": "Ditchley-Foundation|dumfries-house-human-centred-ai-principles|2026-12-05",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "正式公布十項跨產業自願原則，聚焦人類責任、環境與公平分配"
+      },
+      "summary": "Dumfries House Principles 主張 AI 服務人類與環境、前沿開發保持審慎、高風險決策由人類負責，並公平分配利益與負擔；框架不具監管效力。",
+      "from_file": "output/2026/12/05.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Hugging Face Hub 開始託管 Docker 與 OCI 容器",
+      "url": "https://huggingface.co/changelog/enable-container-repos",
+      "source": "Hugging Face",
+      "company": "Hugging Face",
+      "topic": "Hugging Face Container Repos for Docker and OCI images on Hub registry",
+      "fingerprint": "Hugging-Face|hub-container-repos-docker-oci|2026-12-05",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "Hub 新增原生容器倉庫，讓模型與部署映像共用權限和工作流"
+      },
+      "summary": "Hugging Face Container Repos 可在 Hub 託管 Docker 與 OCI 映像，與模型、資料集和 Spaces 並列，並由 cr.hf.co registry 提供。",
+      "from_file": "output/2026/12/05.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Sharp 第二款 Poketomo 對話 AI 角色今天在台日上市",
+      "url": "https://poketomo.com/news/20261112_3.html",
+      "source": "Sharp Poketomo",
+      "company": "Sharp",
+      "topic": "second Poketomo conversational AI character Japan Taiwan launch and shared plan",
+      "fingerprint": "Sharp|poketomo-second-character-taiwan-japan-launch|2026-12-05",
+      "section": "tools",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source",
+          "new_market"
+        ],
+        "note": "今日在日本與台灣正式上市，並新增多台角色互聊和共享額度"
+      },
+      "summary": "Sharp 第二款 Poketomo 對話 AI 角色於 12 月 5 日在日本與台灣上市，附近裝置可自發互聊，Share Plan 支援 2 至 5 台共用對話額度。",
+      "from_file": "output/2026/12/05.md"
     }
   ],
   "reason_picked_schema": {
