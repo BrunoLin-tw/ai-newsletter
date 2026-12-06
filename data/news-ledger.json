@@ -25268,6 +25268,108 @@
       },
       "summary": "Sharp 第二款 Poketomo 對話 AI 角色於 12 月 5 日在日本與台灣上市，附近裝置可自發互聊，Share Plan 支援 2 至 5 台共用對話額度。",
       "from_file": "output/2026/12/05.md"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Freehand 讓模型自己管理工具與記憶",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "source": "Microsoft Research",
+      "company": "Microsoft Research",
+      "topic": "Freehand minimal agent harness with self-managed shell memory and cost meter",
+      "fingerprint": "Microsoft-Research|freehand-minimal-self-managed-agent-harness|2026-12-06",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "workflow_automation"
+        ],
+        "note": "公開程式碼與跨五領域評測，量化極簡 harness 的效能與成本優勢"
+      },
+      "summary": "Freehand 只給模型約 200 字提示、Bash、可編輯記憶與成本計量，在 11 組測試全部超越 Codex、Claude Code、Gemini CLI 等原生 harness，平均高 5.1 分、成本低 49%。",
+      "from_file": "output/2026/12/06.md"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Ash 把機器人 VLA 壓進 Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Multiverse Computing / Hugging Face",
+      "company": "Multiverse Computing",
+      "topic": "Ash compact vision-language-action models for embedded robot deployment",
+      "fingerprint": "Multiverse-Computing|ash-compact-edge-robot-vla|2026-12-06",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "模型縮小約六成並首次在 8GB Jetson 上實測四次每秒決策"
+      },
+      "summary": "Ash-Droid 與 Ash-Libero 將 π0.5 縮小約 60%，在公開模擬基準提高成功率；原模型塞不進 8GB Jetson，Ash 可用約 2.9GB 記憶體達每秒約四次決策。",
+      "from_file": "output/2026/12/06.md"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "OpenAI、Anthropic 的未發布模型發現網路密碼學弱點",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic / OpenAI",
+      "company": "Anthropic / OpenAI",
+      "topic": "unreleased frontier models discovered weaknesses in internet cryptography and accelerated post-quantum migration",
+      "fingerprint": "Anthropic-OpenAI|unreleased-models-internet-cryptography-weaknesses|2026-12-06",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "security_or_incident",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "首次聯合確認各自模型發現弱點，並把後量子遷移提前至 2027 上半年"
+      },
+      "summary": "OpenAI 與 Anthropic 分別以未發布模型找到既存密碼學弱點，稱目前不構成立即公共威脅且不影響 NIST 後量子標準，並將自家系統遷移時程提前到 2027 上半年。",
+      "from_file": "output/2026/12/06.md"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "YouTube 將純 AI 音樂排除在訂閱分潤之外",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "source": "YouTube",
+      "company": "YouTube",
+      "topic": "YouTube excludes fully AI music from subscription payouts and launches singing voice likeness detection",
+      "fingerprint": "YouTube|fully-ai-music-subscription-payout-exclusion|2026-12-06",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [
+          "official_source",
+          "creative_tools"
+        ],
+        "note": "訂閱分潤、歌聲仿冒偵測與推薦機制同步改變，直接影響 AI 音樂生態"
+      },
+      "summary": "YouTube 將純 AI 音樂排除在訂閱分潤之外，推出歌聲相似度偵測供藝人要求下架仿聲內容，並降低低品質 AI 音軌的推薦曝光。",
+      "from_file": "output/2026/12/06.md"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Google 用行為偵測抓 AI Agent 的 token 浪費",
+      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "source": "Google Developers",
+      "company": "Google",
+      "topic": "Gemini Enterprise Agent Anomaly Detection token misuse behavioral detector private preview",
+      "fingerprint": "Google|agent-anomaly-token-misuse-detector|2026-12-06",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "security_research",
+          "workflow_automation"
+        ],
+        "note": "私人預覽新增 token 行為偵測，並公開召回率與精確率改善數據"
+      },
+      "summary": "Gemini Enterprise Agent Platform 的 Token Misuse detector 用統計篩選加 LLM 複核辨識暴增輸出、遞迴摘要與無限迴圈，模擬測試召回率由 29% 升至 76%、精確率由 94% 升至 98%。",
+      "from_file": "output/2026/12/06.md"
     }
   ],
   "reason_picked_schema": {
