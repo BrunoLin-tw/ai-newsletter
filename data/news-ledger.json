@@ -25370,6 +25370,125 @@
       },
       "summary": "Gemini Enterprise Agent Platform 的 Token Misuse detector 用統計篩選加 LLM 複核辨識暴增輸出、遞迴摘要與無限迴圈，模擬測試召回率由 29% 升至 76%、精確率由 94% 升至 98%。",
       "from_file": "output/2026/12/06.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "MeterPrint 用 token 計量辨識 API 背後的 LLM",
+      "url": "https://arxiv.org/abs/2612.06667",
+      "source": "arXiv",
+      "company": "MeterPrint Research Team",
+      "topic": "black-box LLM version identification using prompt token-count fingerprints and API behavior",
+      "fingerprint": "MeterPrint|llm-token-usage-version-fingerprinting|2026-12-07",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "security_research",
+          "benchmark_detail"
+        ],
+        "note": "arXiv 今日公告，提供跨 56 個商用端點的版本辨識實測"
+      },
+      "summary": "MeterPrint 以中英文提示的 token 數建立模型指紋，再結合推理深度等特徵，在 56 個商用端點上達 98.2% 精確版本辨識率。",
+      "from_file": "output/2026/12/07.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "FOCUS 把既有多機位人像資料補成 3D 視線資料集",
+      "url": "https://arxiv.org/abs/2612.06670",
+      "source": "arXiv",
+      "company": "FOCUS Research Team",
+      "topic": "calibration-free multi-view 3D gaze annotation for existing human capture datasets",
+      "fingerprint": "FOCUS|multiview-3d-gaze-annotation|2026-12-07",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "benchmark_detail"
+        ],
+        "note": "arXiv 今日公告，讓既有多機位資料不需重拍即可補上逐眼視線"
+      },
+      "summary": "FOCUS 結合虹膜幾何、3D fixation anchors 與學習式校正，不需受試者重新做目標校準，就能替既有多機位資料產生逐眼 3D gaze 標註。",
+      "from_file": "output/2026/12/07.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "兩個座標 token 讓通用 VLM 點得更快",
+      "url": "https://arxiv.org/abs/2612.06627",
+      "source": "arXiv",
+      "company": "Low-Cost VLM Pointing Research Team",
+      "topic": "two-token coordinate output post-training for faster pointing in generalist vision-language models",
+      "fingerprint": "VLM-Pointing|two-token-coordinate-post-training|2026-12-07",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "benchmark_detail",
+          "workflow_automation"
+        ],
+        "note": "arXiv 今日公告，公開低成本 LoRA 與延遲、準確率完整實測"
+      },
+      "summary": "研究以 5 萬筆資料與 LoRA 教通用 VLM 用兩個專用 token 輸出座標，單點延遲降 24% 至 60%，後續每點降 91% 至 93%。",
+      "from_file": "output/2026/12/07.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "OpenAI 公開六篇論文，宣稱反駁四維平滑龐加萊猜想",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "source": "OpenAI Math",
+      "company": "OpenAI",
+      "topic": "six manuscripts and Lean proof claiming exotic four-spheres disprove the smooth four-dimensional Poincare conjecture",
+      "fingerprint": "OpenAI|smooth-4d-poincare-exotic-spheres-claim|2026-12-07",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "六份手稿與 Lean 證明首度成套公開，重大主張仍待獨立審查"
+      },
+      "summary": "OpenAI 公開六份手稿，以 Khovanov homology 與 nonabelian monopoles 兩條路徑構造 exotic four-spheres，並附 Lean 證明；外部驗證仍在進行。",
+      "from_file": "output/2026/12/07.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Google DeepMind 開放 AI 生成的 Lean 4 論文形式化庫",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "source": "Google DeepMind GitHub",
+      "company": "Google DeepMind",
+      "topic": "Formal Papers open AI-generated Lean 4 research formalizations and shared PaperLib library",
+      "fingerprint": "Google-DeepMind|formal-papers-ai-lean4-library|2026-12-07",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "新公開跨年代分庫與 PaperLib，並完整揭露 AI 形式化的驗證限制"
+      },
+      "summary": "Google DeepMind 公開 Formal Papers 與 PaperLib，分享 AI 生成、由 Lean 4 kernel 檢查的論文形式化成果，同時提醒定義與原論文意圖仍可能偏離。",
+      "from_file": "output/2026/12/07.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Gemini API 可在對話途中更換系統指令與工具",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI Blog",
+      "company": "Google",
+      "topic": "Gemini Interactions API mid-conversation system instructions and function tool updates with prompt cache preservation",
+      "fingerprint": "Google|gemini-mid-conversation-system-tool-updates|2026-12-07",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "近七日未收錄；正式預覽讓長時間 Agent 動態換規則且保留 cache"
+      },
+      "summary": "Gemini Interactions API 預覽新增 system_input，可在保留 prompt cache 時更新系統指令並加入或移除 function tools。",
+      "from_file": "output/2026/12/07.md"
     }
   ],
   "reason_picked_schema": {
