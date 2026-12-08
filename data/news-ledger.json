@@ -25489,6 +25489,101 @@
       },
       "summary": "Gemini Interactions API 預覽新增 system_input，可在保留 prompt cache 時更新系統指令並加入或移除 function tools。",
       "from_file": "output/2026/12/07.md"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "NVIDIA 將在 NeurIPS 首度現場展示分塊生成模型 Sigma",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA Blog",
+      "company": "NVIDIA",
+      "topic": "Nemotron-Labs-Sigma first live demonstration at NeurIPS 2026",
+      "fingerprint": "NVIDIA|sigma-neurips-live-demo|2026-12-08",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "權重先前已公開，這次新進展是首次現場示範。"
+      },
+      "summary": "NVIDIA 表示，這款 80 億參數級的擴散語言模型會整塊生成文字，在數學推理和程式碼任務中每輪產出超過 16 個 token；這次是現場展示，不是新一輪權重發布。",
+      "from_file": "output/2026/12/08.md"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Google Cloud 揭露 Gemini 4 的工具呼叫採用率",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+      "source": "Google Cloud Blog",
+      "company": "Google Cloud",
+      "topic": "Gemini 4 Neon and Hydrogen production tool usage and customer evaluations",
+      "fingerprint": "Google Cloud|gemini-4-neon-hydrogen-production-tool-usage|2026-12-08",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "新增不同於語音模型與 API 更新的實際採用數據。"
+      },
+      "summary": "Google Cloud 表示，兩款模型各自上線後頭四個完整日，Neon 有 80% 的請求啟用工具，Hydrogen 為 75%。遊戲開發商 Latitude 也回報，Hydrogen 的遊戲狀態檢查通過率為 72.6%，高於現用模型的 55.7%。",
+      "from_file": "output/2026/12/08.md"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "AMD 收購 Robotec.ai，把機器人模擬接上自家硬體",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "source": "AMD Newsroom",
+      "company": "AMD",
+      "topic": "AMD acquisition of Robotec.ai for robotics simulation",
+      "fingerprint": "AMD|robotec-ai-acquisition|2026-12-08",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "收購已完成，補上機器人部署前的模擬與測試能力。"
+      },
+      "summary": "Robotec.ai 的技術涵蓋數位孿生、物理模擬及硬體迴路測試。AMD 計畫讓開發者在選定硬體前，就能測試哪些工作應留在感測器或馬達端、哪些應集中處理。",
+      "from_file": "output/2026/12/08.md"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "OpenAI、Notion 等四家公司推動 Agent 共用工作資料",
+      "url": "https://interoperable-context.org/letter",
+      "source": "Interoperable Context",
+      "company": "OpenAI / Notion / Microsoft / NVIDIA",
+      "topic": "Interoperable Context joint letter on AI agent portability",
+      "fingerprint": "OpenAI / Notion / Microsoft / NVIDIA|interoperable-context-joint-letter|2026-12-08",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "四家公司共同承諾擴充跨平台標準，並非單一產品整合。"
+      },
+      "summary": "四家公司承諾擴充 MCP、AGENTS.md 等既有標準，讓知識庫、文件、技能與指令能在不同 Agent 間重用。這封聯名信未承諾搬移聊天紀錄或個人記憶，也未公布上線時程。",
+      "from_file": "output/2026/12/08.md"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "AWS Quick 新增用量資料集，可追蹤 Agent 使用時數",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "source": "AWS What's New",
+      "company": "AWS",
+      "topic": "AWS Quick organization-wide observability datasets for agent and Kiro usage",
+      "fingerprint": "AWS|quick-usage-datasets-agent-observability|2026-12-08",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "不同於先前的 Quick Docs 協作，這次新增管理用量報表。"
+      },
+      "summary": "管理員可把聊天活動、Agent 時數、回饋和索引用量匯入自家 S3，透過儀表板或自然語言查詢分析，還能接上 Kiro 的個人用量，按部門或成本中心分攤。",
+      "from_file": "output/2026/12/08.md"
     }
   ],
   "reason_picked_schema": {
