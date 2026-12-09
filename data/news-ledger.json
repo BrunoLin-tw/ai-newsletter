@@ -25584,6 +25584,101 @@
       },
       "summary": "管理員可把聊天活動、Agent 時數、回饋和索引用量匯入自家 S3，透過儀表板或自然語言查詢分析，還能接上 Kiro 的個人用量，按部門或成本中心分攤。",
       "from_file": "output/2026/12/08.md"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Nano Banana 3 可只改圖片裡的單一物件",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google DeepMind",
+      "company": "Google DeepMind",
+      "topic": "Nano Banana 3 precise local editing, image layers, and editable SVG output",
+      "fingerprint": "Google DeepMind|nano-banana-3-local-editing|2026-12-09",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "這次是 Google 新一代圖像模型上線，重點是局部編輯和分層輸出。"
+      },
+      "summary": "Google 的新圖像模型可用點選、塗鴉或文字指定物件，只編輯選定區域；也能把平面圖拆成背景、物件與文字圖層。Gemini API 和 Google Flow 可輸出文字仍可編輯的 SVG。",
+      "from_file": "output/2026/12/09.md"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Hugging Face 今晚輪替 SSH 主機金鑰",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "company": "Hugging Face",
+      "topic": "Hub, Spaces and Jobs post-quantum SSH host-key rotation",
+      "fingerprint": "Hugging Face|hub-post-quantum-ssh-host-key-rotation|2026-12-09",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "不同於先前的產業遷移宣示，這次有三個服務的實際換鑰時間。"
+      },
+      "summary": "台灣時間 17:00，Hub、Spaces 與 Jobs 的 SSH 端點將換用包含後量子簽章的主機金鑰。透過 SSH 連線的使用者和 CI 需依官方指紋更新 known_hosts；HTTPS 與權杖不受影響。",
+      "from_file": "output/2026/12/09.md"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Anthropic 更新 Claude 使用政策，限制密碼破解研究",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "source": "Claude Changelog",
+      "company": "Anthropic",
+      "topic": "Claude usage-policy change and cryptanalysis safeguards rollout",
+      "fingerprint": "Anthropic|claude-cryptanalysis-safeguards-rollout|2026-12-09",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "繼聯合聲明之後，Anthropic 這次正式修改使用政策，並在三款模型啟用限制。"
+      },
+      "summary": "Anthropic 禁止用 Claude 開發破解廣泛使用的密碼系統的新方法或改良方法，並已在 Opus 5.5、Fable 5.2 和 Mythos 5.2 啟用相應防護。官方表示，替應用程式加入加密或修補加密程式碼並非限制對象。",
+      "from_file": "output/2026/12/09.md"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "美國公開 NVIDIA 伺服器出口案追加起訴書",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "source": "U.S. Department of Justice",
+      "company": "NVIDIA",
+      "topic": "U.S. unseals superseding indictment naming Shao in Megaspeed Nvidia server export case",
+      "fingerprint": "NVIDIA|megaspeed-shao-superseding-indictment|2026-12-09",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "美國司法部公開追加起訴書，較三月的案件新增一名被告。"
+      },
+      "summary": "美國司法部指控 Shuwei「Sam」Shao 涉嫌為新加坡雲端業者 Megaspeed 及其客戶籌措資金購買搭載 NVIDIA GPU 的伺服器，並協調運往中國。另兩名被告已於三月遭起訴；這些指控尚未經法院認定。",
+      "from_file": "output/2026/12/09.md"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Perplexity 揭露如何用 Codex 寫測試、審程式碼",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+      "source": "OpenAI",
+      "company": "Perplexity",
+      "topic": "Perplexity Computer and engineering workflow disclosed in OpenAI customer case study",
+      "fingerprint": "Perplexity|perplexity-computer-codex-daybreak-case-study|2026-12-09",
+      "section": "tools",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "這是 Perplexity 公開工程團隊如何實際使用工具的案例，不是新功能上線。"
+      },
+      "summary": "Perplexity 的工程團隊透過遠端開發環境用 Codex 撰寫程式與測試、審查變更，並試用 Daybreak 做跨系統的安全審查；對外的 Computer 工具則可依任務選用 GPT-6 Astra 或 Sol。",
+      "from_file": "output/2026/12/09.md"
     }
   ],
   "reason_picked_schema": {
