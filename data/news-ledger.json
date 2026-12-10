@@ -25679,6 +25679,101 @@
       },
       "summary": "Perplexity 的工程團隊透過遠端開發環境用 Codex 撰寫程式與測試、審查變更，並試用 Daybreak 做跨系統的安全審查；對外的 Computer 工具則可依任務選用 GPT-6 Astra 或 Sol。",
       "from_file": "output/2026/12/09.md"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "TensorFlow 2.22 支援 Python 3.14 與 CUDA 13",
+      "url": "https://developers.googleblog.com/en/whats-new-in-tensorflow-222/",
+      "source": "Google Developers Blog",
+      "company": "Google",
+      "topic": "TensorFlow 2.22 adds Python 3.14 and CUDA 13 packages",
+      "fingerprint": "Google|tensorflow-2-22|2026-12-10",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "正式發布，更新 Python 與 GPU 執行環境。"
+      },
+      "summary": "新版加入 Python 3.14 支援及 NVIDIA 的 tensorflow-cuda13 套件，並更新 cuDNN 與 Intel oneDNN。Google 表示後續版本將專注於重大錯誤修正與依賴更新。",
+      "from_file": "output/2026/12/10.md"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Perimeter Compute 募資 4,100 萬美元，要把 GPU 裝進既有商辦",
+      "url": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html",
+      "source": "Perimeter Compute",
+      "company": "Perimeter Compute",
+      "topic": "Seed funding to deploy distributed GPU inference hubs in existing commercial buildings",
+      "fingerprint": "Perimeter Compute|building-power-inference-hubs-seed|2026-12-10",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "種子輪資金將用於擴大既有建築的推論據點部署。"
+      },
+      "summary": "這輪種子資金由 Prelude Ventures 領投。Perimeter 計畫利用現有建築多餘的供電與冷卻容量部署 GPU 推論叢集，縮短新增算力所需的時間。",
+      "from_file": "output/2026/12/10.md"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Mazda 與 OpenAI 用 Astra 模擬汽車零件設計",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "Mazda and OpenAI joint Astra automotive engineering simulation results",
+      "fingerprint": "OpenAI|mazda-astra-automotive-simulation|2026-12-10",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "公開與 Mazda 合作的工程模擬成果，也揭露局部最佳化的限制。"
+      },
+      "summary": "OpenAI 表示，Astra 提出的吸能件在撞擊模擬中比矩形基準多吸收近一倍能量，重量更輕、傳遞的峰值力不變；另一項車頭改型雖改善局部氣流，卻在整車模擬中增加風阻。",
+      "from_file": "output/2026/12/10.md"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Google 與南非共同開發政策研究助手",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google Research",
+      "company": "Google",
+      "topic": "Policy Compass research collaboration for testing draft policy against public economic data",
+      "fingerprint": "Google|policy-compass-south-africa|2026-12-10",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "研究公告揭露兩年合作規劃與公開資料、可追溯來源的使用原則。"
+      },
+      "summary": "Google Research、南非總統府與史坦陵布希大學將在普勒托利亞用真實案例共同開發 Policy Compass，探索如何以公開資料評估政策草案的經濟影響。分析結果須可追溯，決策仍由人員負責。",
+      "from_file": "output/2026/12/10.md"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "IBM CUGA 可定時追蹤 GitHub，主動把摘要貼到 Discord",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "IBM Research",
+      "company": "IBM",
+      "topic": "CUGA open-source event triggers and messaging channels for proactive agent workflows",
+      "fingerprint": "IBM|cuga-events-and-channels|2026-12-10",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "新增事件觸發與聊天回報，而非只在收到提示時執行。"
+      },
+      "summary": "開源框架新增 Events 與 Channels，可由排程、Webhook 或定期輪詢觸發，也能把結果送到 Slack、Telegram 等既有聊天室。IBM 示範了只讀取 GitHub 資料、不修改儲存庫的巡查助手。",
+      "from_file": "output/2026/12/10.md"
     }
   ],
   "reason_picked_schema": {
