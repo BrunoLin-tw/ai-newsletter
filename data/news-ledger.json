@@ -25774,6 +25774,120 @@
       },
       "summary": "開源框架新增 Events 與 Channels，可由排程、Webhook 或定期輪詢觸發，也能把結果送到 Slack、Telegram 等既有聊天室。IBM 示範了只讀取 GitHub 資料、不修改儲存庫的巡查助手。",
       "from_file": "output/2026/12/10.md"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Google 推出兩款 Gemini 轉錄模型，錄音最長可達 8 小時",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google DeepMind",
+      "company": "Google",
+      "topic": "gemini transcribe 1",
+      "fingerprint": "Google|gemini-transcribe-1|2026-12-11",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "新款專用轉錄模型，不是先前報導的 Gemini 對話工具更新。"
+      },
+      "summary": "Live 版支援 88 種語言，主打即時串流與電話音訊；批次版支援 93 種語言，可輸出逐字時間戳。兩款都已上架 Gemini API。",
+      "from_file": "output/2026/12/11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Amazon SageMaker AI optimizer 把模型評估和微調串在一起",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS",
+      "topic": "sagemaker ai optimizer",
+      "fingerprint": "AWS|sagemaker-ai-optimizer|2026-12-11",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "新增模型評估與微調工作流程，和先前的 AWS Quick 用量統計不同。"
+      },
+      "summary": "開發團隊可先設定品質、延遲與成本目標，再用同一套流程準備資料、評估模型及微調。AWS 示範以合成資料訓練小模型擷取自行車零件規格，但尚未用真實商品資料驗證。",
+      "from_file": "output/2026/12/11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Meta 在澳洲推出小型企業版 Muse，新增 Xero 與 HubSpot 整合",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+      "source": "Meta Newsroom",
+      "company": "Meta",
+      "topic": "muse small business australia",
+      "fingerprint": "Meta|muse-small-business-australia|2026-12-11",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "不同於 Muse Charm 個人裝置，這次是澳洲小型企業版與商務整合。"
+      },
+      "summary": "店家可把財務與行銷資料放在一起分析，或用既有品牌素材製作促銷貼文。Muse 要發布、傳送訊息或花錢前，仍需店家批准。",
+      "from_file": "output/2026/12/11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Databricks 正式開放 Genie Code CLI",
+      "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+      "source": "Databricks Blog",
+      "company": "Databricks",
+      "topic": "genie code cli ga",
+      "fingerprint": "Databricks|genie-code-cli-ga|2026-12-11",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "本地 CLI 正式開放，沿用既有 Genie 預算和工作區權限。"
+      },
+      "summary": "這款資料與 AI 開發助手可在本機編輯檔案，也能依使用者權限在 Databricks 工作區查詢資料及部署資源。它沿用 Genie 的預算與用量控管，不必另訂模型服務。",
+      "from_file": "output/2026/12/11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "GitHub Desktop 4.0 可用 Copilot 把變更拆成多筆提交",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "source": "GitHub Changelog",
+      "company": "GitHub",
+      "topic": "desktop 4 copilot commits",
+      "fingerprint": "GitHub|desktop-4-copilot-commits|2026-12-11",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "Copilot 可拆分並建立多筆提交，不只是替單筆提交寫訊息。"
+      },
+      "summary": "選好要提交的變更後，Copilot 能依用途分組、個別建立提交並撰寫訊息。新版也讓工作和個人帳號各自使用不同的 Git 作者姓名與電子郵件。",
+      "from_file": "output/2026/12/11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Google Playground 開放逾 30 個新國家，可用文字做遊戲",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google The Keyword",
+      "company": "Google",
+      "topic": "playground country expansion",
+      "fingerprint": "Google|playground-country-expansion|2026-12-11",
+      "section": "tools",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "美國首發後首次擴大到逾 30 個新國家。"
+      },
+      "summary": "這個瀏覽器工具支援逾 40 種語言，不必寫程式就能建立遊戲。作品可以用連結分享，也能發布到社群讓其他人玩。",
+      "from_file": "output/2026/12/11.md"
     }
   ],
   "reason_picked_schema": {
