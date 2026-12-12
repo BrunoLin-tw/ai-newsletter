@@ -25888,6 +25888,126 @@
       },
       "summary": "這個瀏覽器工具支援逾 40 種語言，不必寫程式就能建立遊戲。作品可以用連結分享，也能發布到社群讓其他人玩。",
       "from_file": "output/2026/12/11.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "OpenAI 發布 GPT-6.3 Astra，首次原生理解影音",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "GPT-6.3 Astra native audio video perception and persistent mode",
+      "fingerprint": "OpenAI|gpt-6-3-astra-native-audio-video-persistent-mode|2026-12-12",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "相較近兩日的 Astra 應用報導，這是新模型正式發布，新增原生影音理解與 persistent mode。"
+      },
+      "summary": "GPT-6.3 Astra 可直接處理聲音與影片動作，並在 Codex 與 Responses API 加入可連續工作數小時甚至超過一天的 persistent mode；API 價格維持每百萬 token 輸入 8 美元、輸出 40 美元。",
+      "from_file": "output/2026/12/12.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Thinking Machines 開放 Inkling 2 Mini Base 權重",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "source": "Thinking Machines Lab",
+      "company": "Thinking Machines Lab",
+      "topic": "Inkling 2 Mini Base open-weight pretrained checkpoint for alignment research",
+      "fingerprint": "Thinking Machines Lab|inkling-2-mini-base-open-weights|2026-12-12",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "首次公開未經 SFT 與 RL 的基礎模型權重，方便研究 persona、對齊與後訓練。"
+      },
+      "summary": "Inkling 2 Mini Base 是 264 億參數的循環式 MoE 基礎模型，每個 token 啟用 34 億參數；Apache 2.0 權重可供研究 persona、對齊與自訂後訓練方法。",
+      "from_file": "output/2026/12/12.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "美國白宮要求用先進 AI 強化聯邦網路防禦",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "source": "The White House",
+      "company": "U.S. White House",
+      "topic": "NSPM-19 AI-enabled federal cybersecurity modernization and incident response",
+      "fingerprint": "U.S. White House|nspm-19-ai-cybersecurity-modernization|2026-12-12",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "新備忘錄為聯邦事故應變、測試環境與老舊 IT／OT 改造設定 30、60、90 天期限。"
+      },
+      "summary": "NSPM-19 要求 30 天內更新跨部會事故應變方案、60 天內推動安全測試環境，並在 90 天內提出無法靠傳統修補之老舊 IT／OT 系統的汰換或零信任改造計畫。",
+      "from_file": "output/2026/12/12.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "日立與 Sakana AI 結盟，讓 AI 防禦工業與社會基礎設施",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "source": "Sakana AI",
+      "company": "Hitachi / Sakana AI",
+      "topic": "strategic alliance for AI cyber defense in OT and sovereign AI",
+      "fingerprint": "Hitachi-Sakana AI|ot-cyber-defense-sovereign-ai-alliance|2026-12-12",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "合作將在鐵路、能源與製造環境驗證從漏洞發現到人工核准修復的 AI 防禦流程。"
+      },
+      "summary": "雙方將 Sakana Fugu Cyber 與日立的 OT 經驗結合，涵蓋漏洞發現、衝擊分析到修復，並在鐵路、能源與製造環境驗證；實際修復仍由專家最終決定。",
+      "from_file": "output/2026/12/12.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Oura 完成收購 AI 原生醫療平台 Counsel Health",
+      "url": "https://www.businesswire.com/news/home/20261211979296/en/Oura-Completes-Acquisition-of-Counsel-Health",
+      "source": "ŌURA / Business Wire",
+      "company": "Oura / Counsel Health",
+      "topic": "Oura completion of Counsel Health AI-native primary care acquisition",
+      "fingerprint": "Oura|counsel-health-acquisition-completed|2026-12-12",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "healthcare"
+        ],
+        "note": "11 月只宣布協議，本次是 6.25 億美元收購正式完成並開始整合臨床照護。"
+      },
+      "summary": "Counsel 把醫療 AI 與自有醫師團隊結合；收購完成後，Oura 將把穿戴裝置的連續健康資料接到個人化臨床照護，同時持續服務保險、醫療體系與企業客戶。",
+      "from_file": "output/2026/12/12.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "NVIDIA 開源零售 AI 助理藍圖，實測前綴快取可提升 1.7 倍吞吐量",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "source": "NVIDIA Developer Blog",
+      "company": "NVIDIA",
+      "topic": "open retail AI assistant blueprint and prefix-caching inference benchmark",
+      "fingerprint": "NVIDIA|retail-ai-assistant-prefix-cache-blueprint|2026-12-12",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "workflow_automation"
+        ],
+        "note": "新開源參考代理附完整追蹤與 AIPerf 重播流程，並公開四張 H100 的快取實測數據。"
+      },
+      "summary": "參考代理以 Nemotron 3.5 Super VL、LangChain Deep Agents 與 OpenTelemetry 組成；在四張 H100、64 個並行對話下，前綴快取把首 token 延遲約減半，吞吐量由 3.2 提升到 5.4 requests/s。",
+      "from_file": "output/2026/12/12.md"
     }
   ],
   "reason_picked_schema": {
