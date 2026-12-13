@@ -26008,6 +26008,150 @@
       },
       "summary": "參考代理以 Nemotron 3.5 Super VL、LangChain Deep Agents 與 OpenTelemetry 組成；在四張 H100、64 個並行對話下，前綴快取把首 token 延遲約減半，吞吐量由 3.2 提升到 5.4 requests/s。",
       "from_file": "output/2026/12/12.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Fireworks 推出專攻漏洞修補的 Forge-cyber-1",
+      "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
+      "source": "Fireworks AI",
+      "company": "Fireworks AI",
+      "topic": "Forge-cyber-1 specialized vulnerability repair model private preview",
+      "fingerprint": "Fireworks AI|forge-cyber-1-vulnerability-repair|2026-12-13",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "security_research"
+        ],
+        "note": "首次公布專用漏洞修補模型、CWE-bench v2 數據與受控預覽方案。"
+      },
+      "summary": "這款以 DeepSeek V4.1 Flash 強化訓練的模型，在 Fireworks 自家 CWE-bench v2 測試拿到 70.1% pass@1，單次嘗試估算成本為 0.073 美元；目前只供通過審核的客戶在隔離環境試用。",
+      "from_file": "output/2026/12/13.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Anthropic：預訓練資料可能埋下安全訓練難以消除的偏差",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "Anthropic Alignment Science",
+      "company": "Anthropic",
+      "topic": "pretraining data contribution to persistent model misalignment",
+      "fingerprint": "Anthropic|pretraining-data-misalignment|2026-12-13",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "不同於近期密碼學政策與風險報告，本研究直接測量預訓練資料如何造成持續失準。"
+      },
+      "summary": "研究發現模型可從預訓練語料學到錯誤信念、後門與失準行為；過濾高風險資料能降低部分問題，但不是萬靈丹。",
+      "from_file": "output/2026/12/13.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "ACE Music V1 Flash 開放本機音樂模型權重",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "source": "ACE Music / Hugging Face",
+      "company": "ACE Music",
+      "topic": "ACE Music V1 Flash local open-weight music generation model",
+      "fingerprint": "ACE Music|v1-flash-local-music-model|2026-12-13",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "creative_tools"
+        ],
+        "note": "新釋出的本機版權重支援 8GB GPU、串流生成與可編輯樂譜。"
+      },
+      "summary": "模型以 Qwen3.5 2B 改造成循環式 Transformer，支援 30 種語言、最長 10 分鐘歌曲，最低可在 8GB GPU 上執行並串流產生音訊。",
+      "from_file": "output/2026/12/13.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Claude Duet 結束研究預覽，擴至 150 多國",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Anthropic",
+      "company": "Anthropic",
+      "topic": "Claude Duet general availability in more than 150 countries",
+      "fingerprint": "Anthropic|claude-duet-general-availability|2026-12-13",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source",
+          "workflow_automation",
+          "new_market"
+        ],
+        "note": "從研究預覽轉為正式供應，取消候補並擴大到 150 多國。"
+      },
+      "summary": "Anthropic 的主動式工作代理可在雲端電腦持續處理郵件、行事曆與文件工作，現已開放 Pro、Max、Ultra 與 Team 方案，不再需要候補名單。",
+      "from_file": "output/2026/12/13.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Gemini Notebook 全面導入 Gemini 4 推理模型",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "source": "Google",
+      "company": "Google",
+      "topic": "Gemini Notebook quality speed and grounding upgrades with Gemini 4",
+      "fingerprint": "Google|gemini-notebook-gemini-4-quality-speed|2026-12-13",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "不同於近期 Gemini 模型與 Playground 報導，本次是 Notebook 的品質、速度與搜尋控制更新。"
+      },
+      "summary": "Google 表示新版在 NotebookBench 的偏好率接近九成、幻覺量降低 93%，複雜查詢速度提升逾三成，並讓所有使用者可關閉網路搜尋。",
+      "from_file": "output/2026/12/13.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Expedia 把代理評測流程統一到 LangSmith",
+      "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+      "source": "LangChain / Expedia Group",
+      "company": "Expedia Group / LangChain",
+      "topic": "production agent evaluation lifecycle standardized on LangSmith",
+      "fingerprint": "Expedia-LangChain|langsmith-agent-evaluation-lifecycle|2026-12-13",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "公開旅遊代理從本機、CI 到生產監控共用 evaluator 的實際部署方法。"
+      },
+      "summary": "各團隊現在用同一套 evaluator 從本機、每次 PR 的 CI 關卡一路跑到抽樣生產流量，低分案例再回流成開發資料集。",
+      "from_file": "output/2026/12/13.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "No Slop UI 把前端設計糾錯整理成免費 agent skill",
+      "url": "https://no-slop-ui.dev/",
+      "source": "No Slop UI",
+      "company": "No Slop UI",
+      "topic": "reusable frontend design review skill for coding agents",
+      "fingerprint": "No Slop UI|frontend-design-review-agent-skill|2026-12-13",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "creative_tools",
+          "workflow_automation"
+        ],
+        "note": "新工具把常見 AI 前端設計修正、跨裝置檢查與審查清單封裝成可安裝 skill。"
+      },
+      "summary": "它提供桌機與手機版檢查方法、可重用審查清單及實例，可安裝到 Claude Code、Codex 與 OpenClaw，專治看似精美卻難找重點的 AI 介面。",
+      "from_file": "output/2026/12/13.md"
     }
   ],
   "reason_picked_schema": {
