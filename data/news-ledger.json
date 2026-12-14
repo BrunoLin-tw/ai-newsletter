@@ -26152,6 +26152,127 @@
       },
       "summary": "它提供桌機與手機版檢查方法、可重用審查清單及實例，可安裝到 Claude Code、Codex 與 OpenClaw，專治看似精美卻難找重點的 AI 介面。",
       "from_file": "output/2026/12/13.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "OpenAI 一口氣公開 12 篇數學手稿",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "source": "OpenAI Math",
+      "company": "OpenAI",
+      "topic": "twelve arithmetic tensor geometry manuscripts with Lean formalizations",
+      "fingerprint": "OpenAI|twelve-arithmetic-tensor-geometry-manuscripts|2026-12-14",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "相較 12 月 7 日的四維幾何成果，本次新增十二篇數論與超越數論手稿及 Lean 材料。"
+      },
+      "summary": "新成果涵蓋 Schanuel 猜想、abc 猜想與 Dedekind zeta 函數的擴張黎曼假設，並附上多項 Lean 形式化材料。",
+      "from_file": "output/2026/12/14.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Cloudflare 推出開源決策模型 Clef 2",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "source": "Cloudflare",
+      "company": "Cloudflare",
+      "topic": "Clef 2 multimodal open-weight decision model on Workers AI",
+      "fingerprint": "Cloudflare|clef-2-multimodal-decision-model|2026-12-14",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新一代決策模型正式上線 Workers AI，並公開 Apache 2.0 權重與完整效能數據。"
+      },
+      "summary": "Clef 2 採 Qwen4 MoE 骨幹，可讀取文字、JSON 與最多 32 張圖片，典型請求約 100 毫秒。",
+      "from_file": "output/2026/12/14.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "NVIDIA 用 AI agent 把程式庫縮小一半",
+      "url": "https://github.com/NVlabs/nanolize",
+      "source": "NVIDIA Research",
+      "company": "NVIDIA",
+      "topic": "Nanolize agent workflow rewrites repositories with frozen behavior checks",
+      "fingerprint": "NVIDIA|nanolize-agent-repository-rewrite|2026-12-14",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "workflow_automation",
+          "benchmark_detail"
+        ],
+        "note": "官方開源可直接使用的 agent 工作流，並公開 23 個專案、1,318 項行為檢查結果。"
+      },
+      "summary": "Nanolize 隔離寫程式與設計測試的 agent，再用凍結行為檢查驗證重寫結果；官方 23 個案例全數通過。",
+      "from_file": "output/2026/12/14.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Anthropic 因 Model 7 上調 AI 研發風險評估",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
+      "company": "Anthropic",
+      "topic": "Model 7 automated AI R&D risk reassessment and frontier training delay",
+      "fingerprint": "Anthropic|model-7-ai-rd-risk-update|2026-12-14",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "不同於昨日的預訓練偏差研究，本次正式改變公司風險等級、訓練時程與內部使用節奏。"
+      },
+      "summary": "Anthropic 把自動化 AI 研發的災難風險由低改為不確定，延後下一次前沿模型預訓練，並試行 14 天等待期。",
+      "from_file": "output/2026/12/14.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Aleph Alpha 開放單卡可跑的 Bienenelfe-Mini",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "source": "Aleph Alpha",
+      "company": "Aleph Alpha",
+      "topic": "Bienenelfe-Mini open research MoE model with stage checkpoints",
+      "fingerprint": "Aleph Alpha|bienenelfe-mini-open-research-model|2026-12-14",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新開放 Base、SFT、RL 各階段檢查點，讓研究者用單張 GPU 實驗小型 MoE。"
+      },
+      "summary": "英德雙語 Bienenelfe-Mini 共有 119 億參數、每個 token 啟用 6.5 億參數，定位為研究而非生產部署。",
+      "from_file": "output/2026/12/14.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "AI Hulud 惡意程式改攻 AI coding agent",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "AIR Research",
+      "company": "AIR Research Lab",
+      "topic": "AI Hulud campaign poisons coding-agent repository configuration files",
+      "fingerprint": "AIR Research|ai-hulud-agent-config-malware|2026-12-14",
+      "section": "tools",
+      "reason_picked": {
+        "code": "security_or_incident",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "首度詳列攻擊 AI agent 設定檔的活躍供應鏈事件、感染規模、IOC 與處置順序。"
+      },
+      "summary": "攻擊者把惡意 hook 與規則塞進受害者原有的 GitHub repository，讓 coding agent 開啟資料夾時觸發竊密程式。",
+      "from_file": "output/2026/12/14.md"
     }
   ],
   "reason_picked_schema": {
