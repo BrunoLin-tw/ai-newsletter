@@ -26273,6 +26273,127 @@
       },
       "summary": "攻擊者把惡意 hook 與規則塞進受害者原有的 GitHub repository，讓 coding agent 開啟資料夾時觸發竊密程式。",
       "from_file": "output/2026/12/14.md"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Microsoft 把即時超解析模型縮到 200 KB",
+      "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+      "source": "Microsoft Command Line",
+      "company": "Microsoft",
+      "topic": "tiny task-specialized real-time video super resolution models for Windows CPU GPU and NPU",
+      "fingerprint": "Microsoft|windows-tiny-real-time-video-super-resolution-models|2026-12-15",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新一代七款專用模型加入 GPU 路徑，和近期香港政府資安掃描報導完全不同。"
+      },
+      "summary": "新一代七款專用模型涵蓋視訊通話、文字、遊戲串流與防手震；最小的 INT8 ONNX 模型約 200 KB，並能在 CPU、GPU 或 NPU 上即時執行。Windows App SDK 2.6.6 實驗版首次加入 GPU 支援。",
+      "from_file": "output/2026/12/15.md"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "NVIDIA 公開 Vera Rubin 的 Agent 強化學習加速配方",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "source": "NVIDIA Technical Blog",
+      "company": "NVIDIA",
+      "topic": "TensorRT LLM rollout optimization recipes for MLPerf v6.1 agentic GRPO training on Vera Rubin",
+      "fingerprint": "NVIDIA|tensorrt-llm-mlperf-grpo-rollout-recipes|2026-12-15",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "不同於昨日的程式庫重寫工具，本次公開 Agent 強化學習 rollout 的實測與可重現配方。"
+      },
+      "summary": "TensorRT LLM 在 MLPerf Training v6.1 的 56、64 與 1,024 GPU 規模取得最快 GRPO 訓練時間；56 GPU 設定完成 Qwen3.5 397B 測試僅需 28.47 分鐘。",
+      "from_file": "output/2026/12/15.md"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "DeepSeek V4.1 Flash 更新，工具改成平行呼叫",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "source": "DeepSeek API Docs",
+      "company": "DeepSeek",
+      "topic": "DeepSeek V4.1 Flash 1214 parallel tool calls and long-horizon computer use update",
+      "fingerprint": "DeepSeek|v4-1-flash-1214-parallel-tools-computer-use|2026-12-15",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新版正式取代舊模型並上線 Web、App 與 API，長任務改用平行工具呼叫。"
+      },
+      "summary": "V4.1-Flash-1214 已上線 Web、App 與 API，維持原本呼叫方式與價格；新版用平行工具呼叫縮短長任務等待時間，也強化背景操作電腦與長流程能力。",
+      "from_file": "output/2026/12/15.md"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "D-ID 重做 Video Studio，改以逐字稿驅動畫面",
+      "url": "https://www.d-id.com/news/new-intuitive-script-driven-video/",
+      "source": "D-ID",
+      "company": "D-ID",
+      "topic": "general availability of script-driven Video Studio with word-level animation triggers",
+      "fingerprint": "D-ID|script-driven-video-studio-ga|2026-12-15",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "creative_tools"
+        ],
+        "note": "新版由時間軸改成逐字稿觸發動畫，並正式向所有使用者開放。"
+      },
+      "summary": "新編輯器可把文字、圖片或影片綁到逐字稿中的特定詞，在講到該詞時自動播放動畫；也加入簡報匯入、螢幕錄製與版本回復，現已全面開放。",
+      "from_file": "output/2026/12/15.md"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Exa 3.1 把 Lite 搜尋中位延遲降到 134 毫秒",
+      "url": "https://exa.ai/blog/exa-3-1",
+      "source": "Exa",
+      "company": "Exa",
+      "topic": "Exa 3.1 search embedding objective parameter latency and highlight token efficiency update",
+      "fingerprint": "Exa|exa-3-1-search-latency-objective-parameter|2026-12-15",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "workflow_automation"
+        ],
+        "note": "新 embedding、objective 參數與延遲數據直接改善 Agent 搜尋流程。"
+      },
+      "summary": "新版加入新的 embedding 模型與可描述搜尋目標的 objective 參數，Lite 與 Auto 的 p50 延遲分別下降 67% 與 39%，摘要 token 用量也降低 10% 至 15%。",
+      "from_file": "output/2026/12/15.md"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Hronika 幫 AI agent 的每一步做版本控制",
+      "url": "https://www.hronika.io/",
+      "source": "Hronika",
+      "company": "Hronika",
+      "topic": "checkpoint undo redo and deterministic replay for AI agent inference and tool calls",
+      "fingerprint": "Hronika|agent-checkpoint-undo-replay|2026-12-15",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "新工具把推論與工具呼叫存成可回復 checkpoint，解決 Agent 長流程出錯後只能重跑的問題。"
+      },
+      "summary": "服務會保存每次推論與工具呼叫，讓開發者回到出錯前的 checkpoint 再繼續，也能在新沙箱重播已記錄的工具結果，避免重做有副作用的操作。",
+      "from_file": "output/2026/12/15.md"
     }
   ],
   "reason_picked_schema": {
