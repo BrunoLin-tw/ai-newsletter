@@ -26394,6 +26394,128 @@
       },
       "summary": "服務會保存每次推論與工具呼叫，讓開發者回到出錯前的 checkpoint 再繼續，也能在新沙箱重播已記錄的工具結果，避免重做有副作用的操作。",
       "from_file": "output/2026/12/15.md"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "NVIDIA 推出開放式 Nemotron 3.5 Decision",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "source": "NVIDIA Technical Blog",
+      "company": "NVIDIA",
+      "topic": "open customizable Nemotron 3.5 Decision 8B model for agent routing and safety checks",
+      "fingerprint": "NVIDIA|nemotron-3-5-decision-open-8b-agent-model|2026-12-16",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "security_research"
+        ],
+        "note": "首款 NVIDIA 開放式決策模型，並公布 18 毫秒延遲與企業實測。"
+      },
+      "summary": "這款可客製化的 8B 決策模型不生成文字，而是直接回傳各選項機率；在 RTX PRO 6000 上的中位決策延遲約 18 毫秒，可用於 Agent 的工具路由、安全檢查與人工升級判斷。",
+      "from_file": "output/2026/12/16.md"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Google 發布 Gemini Decision 2，多模態決策每百萬 token 只要 0.1 美元",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google Blog",
+      "company": "Google DeepMind",
+      "topic": "Gemini Decision 2 native multimodal long-context decision model and API launch",
+      "fingerprint": "Google DeepMind|gemini-decision-2-multimodal-api-launch|2026-12-16",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "相較近日其他決策模型，新增原生影音與 PDF 判斷並正式提供 API。"
+      },
+      "summary": "新版可直接判斷文字、圖片、音訊、影片與 PDF，支援一次平行執行多個封閉式問題；價格維持每百萬輸入 token 0.1 美元，輸出 token 不計費。",
+      "from_file": "output/2026/12/16.md"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "ChatGPT 的 dot 現在有自己的 Email",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help Center",
+      "company": "OpenAI",
+      "topic": "ChatGPT dot email address task intake replies and outbound email rollout",
+      "fingerprint": "OpenAI|chatgpt-dot-email-tasks-outbound-mail|2026-12-16",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "dot 新增獨立信箱與對外寄信能力，形成新的非同步任務入口。"
+      },
+      "summary": "Plus 使用者可把信件、附件或對話轉寄給 dot 執行任務；Plus、Pro 與 Business 也能授權它寄信給其他人、讀取回覆並整理比較結果，不必連接既有信箱。",
+      "from_file": "output/2026/12/16.md"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Anthropic 揭露 Claude 曾被用來協助俄軍誘騙招募",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": "Anthropic",
+      "company": "Anthropic",
+      "topic": "Claude misuse in deceptive Russian military recruitment operation and coordinated disruption",
+      "fingerprint": "Anthropic|claude-russia-deceptive-recruitment-disruption|2026-12-16",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "security_or_incident",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "首次完整揭露跨平台誘騙招募鏈，並新增專門政策、偵測與審查流程。"
+      },
+      "summary": "一個至少 52 人的莫斯科團隊用 Claude 維護招募 CRM、撰寫多語腳本、規劃路線並開發監控 App；Anthropic、OpenAI 與 Meta 已停用相關帳號，Anthropic 也新增專門偵測與審查流程。",
+      "from_file": "output/2026/12/16.md"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Google Flow Agent 可在一段對話裡完成 60 秒多鏡頭影片",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google Blog",
+      "company": "Google Labs",
+      "topic": "Google Flow agent multi-shot 60-second video planning generation and targeted editing preview",
+      "fingerprint": "Google Labs|flow-agent-multishot-video-early-access|2026-12-16",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "creative_tools",
+          "workflow_automation"
+        ],
+        "note": "把分鏡、影音生成、配樂與局部修改整合進單一對話工作流。"
+      },
+      "summary": "新版能規劃分鏡、生成畫面與旁白、同步配樂，還能只修改單一鏡頭、字幕或旁白時間；目前向符合資格的 Google AI Ultra 桌面版使用者開放搶先體驗。",
+      "from_file": "output/2026/12/16.md"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Lyria 4 讓 AI 音樂可以局部重做，不必整首重生",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "source": "Google Blog",
+      "company": "Google DeepMind",
+      "topic": "Lyria 4 music model audio references stem editing melody-preserving lyrics translation",
+      "fingerprint": "Google DeepMind|lyria-4-audio-reference-stem-editing-launch|2026-12-16",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "creative_tools"
+        ],
+        "note": "正式加入音訊參考、stem 局部編輯與保留旋律的歌詞翻譯。"
+      },
+      "summary": "Google 新音樂模型支援上傳歌聲或哼唱作為參考、分離與替換單一 stem、保留旋律改寫歌詞及跨語言轉換；所有生成或編輯音軌都帶有 SynthID 浮水印。",
+      "from_file": "output/2026/12/16.md"
     }
   ],
   "reason_picked_schema": {
