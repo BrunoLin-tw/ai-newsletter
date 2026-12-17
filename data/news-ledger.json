@@ -26516,6 +26516,130 @@
       },
       "summary": "Google 新音樂模型支援上傳歌聲或哼唱作為參考、分離與替換單一 stem、保留旋律改寫歌詞及跨語言轉換；所有生成或編輯音軌都帶有 SynthID 浮水印。",
       "from_file": "output/2026/12/16.md"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Google 推出 Gemini Titanium，鎖定前沿資安攻防",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google DeepMind",
+      "company": "Google DeepMind",
+      "topic": "Gemini Titanium frontier cybersecurity model and Fairwind Beacon governed access",
+      "fingerprint": "Google DeepMind|gemini-titanium-frontier-cyber-defense|2026-12-17",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "security_research"
+        ],
+        "note": "不同於昨日的通用決策模型，本次是受控開放的前沿資安模型，附真實漏洞發現與攻防基準。"
+      },
+      "summary": "這款模型在 Chromium 測試中找到 140 個未知漏洞，並在 SEC-bench Pro 取得 92.2% pass@1；目前僅透過 Fairwind Beacon 向核准的關鍵基礎設施與資安夥伴開放。",
+      "from_file": "output/2026/12/17.md"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Perplexity 開源 Hydra 1 Flash，多 Agent 協作研究可平行擴張",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "source": "Perplexity / Hugging Face",
+      "company": "Perplexity",
+      "topic": "Hydra 1 Flash open-weight asynchronous multi-agent reinforcement learning research system",
+      "fingerprint": "Perplexity|hydra-1-flash-multi-agent-research|2026-12-17",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "首次開放 Hydra 權重、協作 harness 與 CLI，並公布多 Agent 擴張實驗。"
+      },
+      "summary": "321B MoE 模型以非同步強化學習訓練，開放 MIT 授權權重、Rust harness 與 CLI；四個 peer 在 WANDR 的平均分數由單 Agent 的 65.5% 提升到 80.6%。",
+      "from_file": "output/2026/12/17.md"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "LangChain 推出 raven-1，專門讀懂百萬 token 的 Agent 軌跡",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "source": "LangChain",
+      "company": "LangChain",
+      "topic": "raven-1 trajectory model for continuous evidence-backed evaluation of long agent runs",
+      "fingerprint": "LangChain|raven-1-agent-trajectory-evaluation|2026-12-17",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "workflow_automation"
+        ],
+        "note": "新模型專門評估長 Agent 軌跡，新增 evidence spans 並把全量線上評測成本壓低。"
+      },
+      "summary": "模型可分析最長 500 萬 token 的執行紀錄，回傳支撐判斷的訊息與工具呼叫位置；官方內部測試稱準確度達 Opus 5.5 的九成，成本低 450 倍。",
+      "from_file": "output/2026/12/17.md"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "AWS 示範 Trust in Depth，讓企業 Agent 在外部規則下放手做事",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS",
+      "topic": "Trust in Depth implementation pattern for governed enterprise agent autonomy",
+      "fingerprint": "AWS|trust-in-depth-enterprise-agent-controls|2026-12-17",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "security_research",
+          "workflow_automation"
+        ],
+        "note": "相較 10 月的概念介紹，本次新增航空改票案例與 Greenlight、AgentCore、CloudWatch Omni 的落地流程。"
+      },
+      "summary": "新案例把權限範圍、Agent 身分、外部政策執行與全程觀測拆成四層，並用航空改票流程說明如何在高風險操作保留人工判斷。",
+      "from_file": "output/2026/12/17.md"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Microsoft 提出 Foundry Agent 的集中式身分治理架構",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/centralized-gateway-governance-and-user-delegation-for-microsoft-foundry-hosted-/4581893",
+      "source": "Microsoft Community Hub",
+      "company": "Microsoft",
+      "topic": "central gateway identity and user delegation architecture for Microsoft Foundry hosted agents",
+      "fingerprint": "Microsoft|foundry-agent-gateway-user-delegation|2026-12-17",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "security_research",
+          "workflow_automation"
+        ],
+        "note": "不同於近日的端側超解析，本次提供可實作的三層 Agent 身分、委派與稽核架構。"
+      },
+      "summary": "架構同時保留 Gateway、Agent workload 與終端使用者三種安全上下文，透過簽章 JWT 與 delegated token，避免 Agent 繞過企業既有的授權與稽核規則。",
+      "from_file": "output/2026/12/17.md"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Hugging Face Tokenizers 1.0 正式版最高快 50 倍",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "company": "Hugging Face",
+      "topic": "Tokenizers 1.0 SIMD performance parity memory footprint and WebAssembly release",
+      "fingerprint": "Hugging Face|tokenizers-1-0-performance-wasm|2026-12-17",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "正式版帶來最高 50 倍速度、完整 parity 測試與瀏覽器／邊緣 WebAssembly 支援。"
+      },
+      "summary": "新版以 SIMD、perfect hash 與重用暫存空間改善效能，99.99% 編碼結果與 0.23 相同；並新增不到 2 MB 的 WebAssembly 套件，可在瀏覽器與邊緣裝置執行。",
+      "from_file": "output/2026/12/17.md"
     }
   ],
   "reason_picked_schema": {
