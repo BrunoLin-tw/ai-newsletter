@@ -26640,6 +26640,129 @@
       },
       "summary": "新版以 SIMD、perfect hash 與重用暫存空間改善效能，99.99% 編碼結果與 0.23 相同；並新增不到 2 MB 的 WebAssembly 套件，可在瀏覽器與邊緣裝置執行。",
       "from_file": "output/2026/12/17.md"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Mistral 5 Nano 與 Flash 開放權重預覽",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral",
+      "company": "Mistral AI",
+      "topic": "Mistral 5 Nano and Flash efficient open-weight MoE preview",
+      "fingerprint": "Mistral AI|mistral-5-nano-flash-open-weight-preview|2026-12-18",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "全新 Nano 與 Flash 權重、API、價格及實測細節同步公開。"
+      },
+      "summary": "Nano 為 95B 參數、每次啟用 7B，可在單張 Hopper GPU 執行；Flash 為 422B、每次啟用 24B，兩款都提供 API 與可下載權重。",
+      "from_file": "output/2026/12/18.md"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "TensorRT RTX 讓 FLUX 影像生成最高快 3.3 倍",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "source": "NVIDIA Technical Blog",
+      "company": "NVIDIA",
+      "topic": "Torch TensorRT RTX acceleration workflow for quantized FLUX diffusion models",
+      "fingerprint": "NVIDIA|torch-tensorrt-rtx-flux-diffusion-acceleration|2026-12-18",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "creative_tools"
+        ],
+        "note": "新增可執行 notebook 與完整 FP8、NVFP4 延遲及顯存實測。"
+      },
+      "summary": "Torch-TensorRT-RTX 可直接嵌回 Diffusers；在 RTX PRO 6000 Blackwell 上，FLUX 3 Image Klein FP8 生成速度提升 3.3 倍，峰值顯存少約 23%。",
+      "from_file": "output/2026/12/18.md"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "NVIDIA Auto-Ontology 替資料 Agent 補上企業語意",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "source": "NVIDIA Technical Blog",
+      "company": "NVIDIA",
+      "topic": "open Auto-Ontology toolkits for reusable business context in analytics agents",
+      "fingerprint": "NVIDIA|auto-ontology-business-context-agent-toolkit|2026-12-18",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "workflow_automation"
+        ],
+        "note": "新開放建模、查詢、評測與交換工具組，並提供 MCP 整合。"
+      },
+      "summary": "工具組能從資料庫 metadata 建立可審核 ontology，讓 Agent 經 MCP 或 REST 共用企業定義；搭配 Claude Opus 5.5 在 BEAVER 評測排名第一。",
+      "from_file": "output/2026/12/18.md"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Anthropic 用 Claude Agent 找出數萬個生物學線索",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "company": "Anthropic",
+      "topic": "Claude Conjectures open biology discovery catalog and research grant program",
+      "fingerprint": "Anthropic|claude-conjectures-biology-catalog-grants|2026-12-18",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "healthcare"
+        ],
+        "note": "首次公開數百項候選發現，並以最高一億美元補助推進實驗。"
+      },
+      "summary": "Anthropic 公開數百項由 Claude Agent 從公開基因體資料找出的候選發現，並提出最高 1 億美元補助，邀請外部科學家進行實驗驗證。",
+      "from_file": "output/2026/12/18.md"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "AstraZeneca 把 Copilot 推向全球 14 萬名員工",
+      "url": "https://ukstories.microsoft.com/features/from-lab-to-laptop-inside-astrazenecas-ai-transformation/",
+      "source": "Microsoft UK Stories",
+      "company": "Microsoft / AstraZeneca",
+      "topic": "enterprise-wide Copilot rollout and employee-built agents at AstraZeneca",
+      "fingerprint": "Microsoft-AstraZeneca|copilot-140k-employees-50k-agents|2026-12-18",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "healthcare",
+          "workflow_automation"
+        ],
+        "note": "14 萬人部署與逾五萬個內部 Agent，呈現罕見的大規模落地。"
+      },
+      "summary": "AstraZeneca 正向全球 14 萬多名員工推出 Copilot，員工已用 Agent Builder 建立超過 5 萬個 Agent，應用於知識搜尋、法遵審查與 SOP 統整。",
+      "from_file": "output/2026/12/18.md"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Databricks Genie One 現在能直接做即時儀表板",
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/december",
+      "source": "Microsoft Learn",
+      "company": "Databricks / Microsoft",
+      "topic": "Genie One dashboard artifacts with live data and Ask Genie analysis",
+      "fingerprint": "Databricks-Microsoft|genie-one-live-dashboard-artifacts|2026-12-18",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "12 月 18 日新增儀表板 artifact 與依使用者權限執行的即時資料。"
+      },
+      "summary": "Genie One 新 Beta 可建立含 KPI、圖表、篩選器與頁面的 dashboard artifact，並依開啟者權限刷新 live data，再用 Ask Genie 追問。",
+      "from_file": "output/2026/12/18.md"
     }
   ],
   "reason_picked_schema": {
