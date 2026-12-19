@@ -26763,6 +26763,146 @@
       },
       "summary": "Genie One 新 Beta 可建立含 KPI、圖表、篩選器與頁面的 dashboard artifact，並依開啟者權限刷新 live data，再用 Ask Genie 追問。",
       "from_file": "output/2026/12/18.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Meta 開源 Muse Glimmer 1.5，單張消費級 GPU 就能跑",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "source": "Meta AI Research",
+      "company": "Meta",
+      "topic": "Muse Glimmer 1.5 open-weight 30B multimodal local agentic model",
+      "fingerprint": "Meta|muse-glimmer-1-5-local-agentic-open-weights|2026-12-19",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新模型與量化權重正式開放，可在消費級硬體本機部署。"
+      },
+      "summary": "Meta 釋出 300 億參數多模態 Muse Glimmer 1.5、INT4 與 NVFP4 權重及 muse-inference；量化版可在 24 GB 顯卡執行，32 GB 記憶體可容納百萬 token 上下文。",
+      "from_file": "output/2026/12/19.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "OpenAI 用 AI 在陌生晶片上寫出接近理論極限的核心",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "source": "OpenAI",
+      "company": "OpenAI / Etched",
+      "topic": "AI-generated inference kernels for unfamiliar Etched hardware near roofline performance",
+      "fingerprint": "OpenAI-Etched|ai-kernel-optimization-unfamiliar-hardware|2026-12-19",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "首次展示模型在訓練資料外晶片上自動寫 kernel 的完整實測。"
+      },
+      "summary": "OpenAI 模型只靠 Etched 架構文件，28 小時內把 Kimi-K3 Gated MLA kernel 推到 roofline 的 97%，並讓 DeepSeek-V3.1 解碼效能提升 27% 至 116%。",
+      "from_file": "output/2026/12/19.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Google Cogentic 多 Agent 系統推進多項數學難題",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "Google Research",
+      "company": "Google Research",
+      "topic": "Cogentic Gemini multi-agent mathematical proof discovery across six research areas",
+      "fingerprint": "Google-Research|cogentic-mathematical-proof-discovery|2026-12-19",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新公開跨六個研究領域的具體證明成果與可驗證材料。"
+      },
+      "summary": "由 Gemini 4 模型組成的 Cogentic 系統在數論、賽局理論、組合數學等領域產出新證明，包括自 1971 年以來首個 Cohen–Lenstra 精確新案例。",
+      "from_file": "output/2026/12/19.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "GPT-Live-1.2 讓 ChatGPT 能邊說、邊聽、邊看",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "GPT-Live 1.2 native full-duplex video voice model and API launch",
+      "fingerprint": "OpenAI|gpt-live-1-2-full-duplex-video|2026-12-19",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "GPT-Live 首度原生支援全雙工影片，並同步進入 ChatGPT 與 API。"
+      },
+      "summary": "GPT-Live-1.2 可在語音對話中持續處理手機鏡頭或螢幕分享，已成為付費版 ChatGPT 與 Codex 預設語音模型；API 影音通話每分鐘 0.07 美元。",
+      "from_file": "output/2026/12/19.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Google 推出 Gemini Helium，主攻高流量 Agent 工作",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Google",
+      "company": "Google DeepMind",
+      "topic": "Gemini Helium efficient high-volume agentic coding model launch",
+      "fingerprint": "Google-DeepMind|gemini-helium-high-volume-agentic-model|2026-12-19",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "全新效率模型正式跨 API、企業與消費端上線，含完整價格與實測。"
+      },
+      "summary": "Gemini Helium 比 Hydrogen 少用逾 40% 輸出 token，內部 coding 測試成本低 20% 至 30%；定價每百萬輸入／輸出 token 為 1.5／7.5 美元，提供 100 萬 token 上下文。",
+      "from_file": "output/2026/12/19.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Z.ai 的 GLM 5.4 登上 Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "company": "Z.ai / AWS",
+      "topic": "GLM 5.4 loop transformer multimodal model availability on Amazon Bedrock",
+      "fingerprint": "Zai-AWS|glm-5-4-amazon-bedrock-launch|2026-12-19",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source",
+          "new_market"
+        ],
+        "note": "GLM 5.4 新增 Bedrock 受管推論與 Global、US 兩種資料邊界選項。"
+      },
+      "summary": "GLM 5.4 以共享 28 層區塊跑兩次的 loop transformer 強化推理並新增圖片與影片輸入，現可透過 Bedrock Global 或 US inference profiles 呼叫。",
+      "from_file": "output/2026/12/19.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "SageMaker 可直接按延遲、吞吐或成本目標挑部署",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS",
+      "topic": "numeric SLO targets for SageMaker AI inference deployment recommendations",
+      "fingerprint": "AWS|sagemaker-inference-recommendations-numeric-slo-targets|2026-12-19",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "部署建議新增可驗證的 SLO 數值門檻與依成本排序結果。"
+      },
+      "summary": "SageMaker AI inference recommendations 現可設定 p50／p90 延遲、吞吐量或每百萬 token 成本目標，逐一實測配置並標記 MET／NOT_MET，再按成本排序合格方案。",
+      "from_file": "output/2026/12/19.md"
     }
   ],
   "reason_picked_schema": {
