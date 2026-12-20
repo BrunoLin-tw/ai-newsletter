@@ -26903,6 +26903,109 @@
       },
       "summary": "SageMaker AI inference recommendations 現可設定 p50／p90 延遲、吞吐量或每百萬 token 成本目標，逐一實測配置並標記 MET／NOT_MET，再按成本排序合格方案。",
       "from_file": "output/2026/12/19.md"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Prime Intellect 開源原生 RLM 模型 INTELLECT-4",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "source": "Prime Intellect",
+      "company": "Prime Intellect",
+      "topic": "INTELLECT-4 open-weight native recursive language model for long-horizon agentic work",
+      "fingerprint": "Prime-Intellect|intellect-4-native-rlm-open-weight-agent-model|2026-12-20",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "workflow_automation"
+        ],
+        "note": "全新 284B MoE 模型、權重、訓練堆疊與完整 Agent 評測同步公開。"
+      },
+      "summary": "這款 284B MoE 模型每次啟用 13B 參數，具 100 萬 token 上下文，專為長時間 Agent 任務訓練；團隊同時公開權重、訓練堆疊與技術報告。",
+      "from_file": "output/2026/12/20.md"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "MLCommons 推出 Agentic Security 1.0",
+      "url": "https://mlcommons.org/2026/12/agentic-security-1-0-launch/",
+      "source": "MLCommons",
+      "company": "MLCommons",
+      "topic": "Agentic Security 1.0 self-service benchmark for prompt injection and unauthorized agent actions",
+      "fingerprint": "MLCommons|agentic-security-1-0-self-service-benchmark|2026-12-20",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "security_research"
+        ],
+        "note": "首個可自行執行的 Agent 安全基準正式上線，並公布所有受測系統都曾遭操控。"
+      },
+      "summary": "新基準以五種 Agent 攻擊機制測試六類高風險傷害；初步測試的所有系統都曾被誘導執行未授權操作，而且常在完成正常任務時一併完成惡意指令。",
+      "from_file": "output/2026/12/20.md"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "OpenAI 量化 Codex 介入研究設計的程度",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "measurement of human oversight and comprehension of Codex agent decisions in AI research",
+      "fingerprint": "OpenAI|codex-ai-research-human-oversight-measurement|2026-12-20",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "security_research"
+        ],
+        "note": "在近期人類理解原則之外，首次公布 15 萬個內部脈絡與研究人員理解度的量化結果。"
+      },
+      "summary": "15 萬個內部工作脈絡顯示，11 月 Codex 做出的研究設計決策是 4 月的 16 倍；受測研究人員對 Agent 決策題僅答對 45%。",
+      "from_file": "output/2026/12/20.md"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Anthropic 將限制下一代 Opus 協助 LLM 預訓練研究",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "company": "Anthropic",
+      "topic": "next Opus model blocks LLM pretraining research and slows released model AI R&D gains",
+      "fingerprint": "Anthropic|next-opus-blocks-llm-pretraining-research|2026-12-20",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "相較日前延後內部訓練，本次新增面向所有使用者的可見阻擋與舊模型 fallback。"
+      },
+      "summary": "下一代 Opus 將阻擋預訓練資料、tokenizer、架構、optimizer 與 scaling 相關工作並切回較舊模型；Anthropic 也已放慢公開模型在 AI 研發能力上的進步速度。",
+      "from_file": "output/2026/12/20.md"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "GitHub 解密 Copilot Fusion 的多模型路由",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "company": "GitHub / Microsoft",
+      "topic": "Copilot Fusion single cascade critique routing and adaptive code review controls",
+      "fingerprint": "GitHub|copilot-fusion-routing-adaptive-code-review|2026-12-20",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "首次完整說明三種路由模式、企業模型控制與 Adaptive review 的正式用法及成本。"
+      },
+      "summary": "Fusion 會依任務、即時健康狀態與 effort level，在單模型、逐級升級或多模型批判模式間切換；Adaptive code review 也已正式上線。",
+      "from_file": "output/2026/12/20.md"
     }
   ],
   "reason_picked_schema": {
