@@ -27007,6 +27007,126 @@
       "summary": "Fusion 會依任務、即時健康狀態與 effort level，在單模型、逐級升級或多模型批判模式間切換；Adaptive code review 也已正式上線。",
       "from_file": "output/2026/12/20.md"
     }
+    ,
+    {
+      "date": "2026-12-21",
+      "title": "NVIDIA 開源 Nemotron-Labs Cascade-3",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "Hugging Face / NVIDIA",
+      "company": "NVIDIA",
+      "topic": "Nemotron-Labs Cascade-3 open 30B MoE model for agentic coding",
+      "fingerprint": "NVIDIA|nemotron-labs-cascade-3-agentic-coding-model|2026-12-21",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": ["official_source", "benchmark_detail"],
+        "note": "新開源 30B-A3B Agent coding 模型，附完整評測與部署方式"
+      },
+      "summary": "NVIDIA 發布 Nemotron-Labs Cascade-3，一款 30B MoE、每次啟用 3B 參數的開放模型，針對 Agent coding、終端操作、資安與 3D 建模訓練；官方模型卡列出 SWE-Pro V2 95.3、SWE-Pro V2 Hard 79.2 等成績。",
+      "from_file": "output/2026/12/21.md"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Google 開源 SpannerCG，替 coding agent 建程式碼地圖",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "Google Cloud Blog",
+      "company": "Google Cloud",
+      "topic": "SpannerCG open source code graph MCP tool for coding agents",
+      "fingerprint": "Google-Cloud|spannercg-code-graph-mcp-coding-agents|2026-12-21",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": ["official_source", "workflow_automation", "benchmark_detail"],
+        "note": "開源圖式程式碼檢索工具，官方測試最多省 50% token 與 65% 工具呼叫"
+      },
+      "summary": "Google Cloud 開源 SpannerCG，以 MCP 連接 Claude Code、Antigravity 與 Codex，讓 Agent 用程式碼圖查詢取代反覆掃檔；內部測試顯示最多可省 50% token、減少 65% 工具呼叫。",
+      "from_file": "output/2026/12/21.md"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "DeepSeek 3FS 新增專用 KVCache client 與 Erasure Coding",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source": "GitHub / DeepSeek",
+      "company": "DeepSeek",
+      "topic": "3FS vnext erasure coding and direct KVCache client for AI inference storage",
+      "fingerprint": "DeepSeek|3fs-vnext-erasure-coding-kvcache-client|2026-12-21",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": ["official_source", "benchmark_detail"],
+        "note": "vnext 加入 EC 與專用快取 client，並公開 100 PiB 正式環境效能"
+      },
+      "summary": "DeepSeek 3FS 的 vnext 分支新增 Erasure Coding 與直接走 chunk API 的專用 KVCache client；官方公布 300 節點正式環境約存放 100 PiB KVCache，平均讀取頻寬 6.3 TiB/s，V4-Flash 命中率約 95%。",
+      "from_file": "output/2026/12/21.md"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "OpenAI 將 Skydive 電腦操作帶上 Windows",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "Skydive computer control expands from macOS to ChatGPT desktop on Windows",
+      "fingerprint": "OpenAI|skydive-windows-desktop-expansion|2026-12-21",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": ["official_source", "workflow_automation"],
+        "note": "Skydive 首度從 macOS 擴大到 Windows 桌面版，屬明確新平台進展"
+      },
+      "summary": "OpenAI 將 Skydive 擴大到 ChatGPT Windows 桌面版，使用者可用語音或文字操作 App；官方稱其以即時畫面串流工作，任務速度超過既有 computer use 十倍，並允許隨時介入改變方向。",
+      "from_file": "output/2026/12/21.md"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Thinking Machines 開放 Inkling Interaction 免費預覽",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "source": "Thinking Machines Lab",
+      "company": "Thinking Machines Lab",
+      "topic": "Inkling Interaction real-time multimodal parallel agent preview",
+      "fingerprint": "Thinking-Machines|inkling-interaction-realtime-parallel-agent-preview|2026-12-21",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": ["official_source", "workflow_automation"],
+        "note": "常駐式多模態模型正式開放美國免費預覽並啟動 API 設計夥伴計畫"
+      },
+      "summary": "Thinking Machines 開放 Inkling Interaction 預覽；模型可一邊聽、看與對話，一邊分叉多個背景 Agent 任務並整合結果。美國 18 歲以上使用者可每日免費試用最多 15 次，API 先向設計夥伴開放。",
+      "from_file": "output/2026/12/21.md"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Glean AI Gateway 替 Claude Code 與 Codex 自動選模型",
+      "url": "https://www.glean.com/blog/glean-ai-gateway-auto-routing",
+      "source": "Glean",
+      "company": "Glean",
+      "topic": "AI Gateway automatic model and reasoning effort routing for Claude Code and Codex",
+      "fingerprint": "Glean|ai-gateway-auto-routing-coding-agents|2026-12-21",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": ["official_source", "workflow_automation", "benchmark_detail"],
+        "note": "自動路由擴大到 Claude Code 與 Codex，公開 2,182 個任務成本評測"
+      },
+      "summary": "Glean AI Gateway 會依任務、部門政策與 reasoning effort，替 Claude Code 與 Codex 選擇模型並固定整段 session；Glean 在 2,182 個公開任務中報告，各模式品質相近但成本皆下降，Claude Frontier 最多省 54%。",
+      "from_file": "output/2026/12/21.md"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Manifold 開源 Chicane，用假資料拖慢 AI 攻擊",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Manifold Security",
+      "company": "Manifold Security",
+      "topic": "Chicane open source decoy reverse proxy for AI-powered attacks",
+      "fingerprint": "Manifold-Security|chicane-ai-attack-decoy-proxy|2026-12-21",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": ["official_source", "security_research"],
+        "note": "以誘餌頁面與假回應防禦 AI 攻擊的新型開源工具正式發布"
+      },
+      "summary": "Manifold 開源 Chicane，可在網站或 API 前方回傳誘餌頁面、假金鑰與模擬成功回應，讓攻擊 Agent 以為動作完成卻碰不到真系統；官方實驗中啟用誘餌後，兩款模型都未再攻入測試站。",
+      "from_file": "output/2026/12/21.md"
+    }
   ],
   "reason_picked_schema": {
     "type": "object",
