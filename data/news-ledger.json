@@ -27126,6 +27126,91 @@
       },
       "summary": "Manifold 開源 Chicane，可在網站或 API 前方回傳誘餌頁面、假金鑰與模擬成功回應，讓攻擊 Agent 以為動作完成卻碰不到真系統；官方實驗中啟用誘餌後，兩款模型都未再攻入測試站。",
       "from_file": "output/2026/12/21.md"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "OpenAI 推出 GPT-Ada，能從零設計 64 位元 CPU",
+      "url": "https://openai.com/index/voyager/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "GPT-Ada Voyager frontier model for autonomous chip software robotics and engineering work",
+      "fingerprint": "OpenAI|gpt-ada-voyager-frontier-engineering-model|2026-12-22",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": ["official_source", "benchmark_detail"],
+        "note": "Voyager 首款模型正式亮相，揭露晶片設計與多 Agent 工程成績"
+      },
+      "summary": "GPT-Ada 是 OpenAI Voyager 計畫首款限量預覽模型；官方測試中，90% 的 64 位元 RISC-V 設計通過功能、面積與效能門檻，通過者預估吞吐平均達參考核心 5 倍。",
+      "from_file": "output/2026/12/22.md"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic",
+      "company": "Anthropic",
+      "topic": "Claude Opus 5.6 and Sonnet 5.6 coding vision spatial reasoning model launch",
+      "fingerprint": "Anthropic|claude-opus-sonnet-5-6-model-launch|2026-12-22",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": ["official_source", "benchmark_detail"],
+        "note": "新一代 Opus 與 Sonnet 同日發布，強化 coding、視覺與空間能力"
+      },
+      "summary": "Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，兩者價格維持不變；Opus 5.6 在 FrontierCode 2.0 得 57.6%，Sonnet 5.6 成為 Claude 免費方案預設模型。",
+      "from_file": "output/2026/12/22.md"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Google 把 Antigravity Agent 搬上手機",
+      "url": "https://antigravity.google/docs/mobile/getting-started/",
+      "source": "Google Antigravity",
+      "company": "Google",
+      "topic": "Antigravity native mobile apps for cloud agents remote control approvals and code review",
+      "fingerprint": "Google|antigravity-mobile-cloud-agent-apps|2026-12-22",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": ["official_source", "workflow_automation"],
+        "note": "原生手機 App 正式支援雲端 Agent、遠端控制與行動審核"
+      },
+      "summary": "Antigravity Mobile 已支援 Android、iPhone 與 iPad，可從手機啟動雲端 Agent、審核步驟與查看程式碼差異；雲端任務在切換 App 或鎖定螢幕後仍會繼續執行。",
+      "from_file": "output/2026/12/22.md"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Amazon 首度讓 Instinct 接上 Alexa 購物能力",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+      "source": "Amazon",
+      "company": "Amazon / Instinct",
+      "topic": "Instinct integration with Alexa for Shopping through Amazon Shopping MCP",
+      "fingerprint": "Amazon|instinct-alexa-shopping-mcp-integration|2026-12-22",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": ["official_source", "new_market"],
+        "note": "Amazon 首次授權第三方個人 Agent 透過 Shopping MCP 提供商品建議"
+      },
+      "summary": "美國 Instinct 使用者可直接在 iMessage 或 RCS 取得 Amazon 商品建議，再轉到 Amazon App 或網站研究與結帳；整合透過 Amazon Shopping MCP 的 Agent 對 Agent 對話完成。",
+      "from_file": "output/2026/12/22.md"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "BCG X Cascade 把 AI 分析變成可重跑的報表",
+      "url": "https://www.bcg.com/x/the-multiplier/cut-llm-costs-ai-planning-analysis",
+      "source": "BCG X",
+      "company": "BCG X",
+      "topic": "Cascade reusable execution plans for repeatable planning analysis without repeated LLM reasoning",
+      "fingerprint": "BCG-X|cascade-reusable-ai-planning-analysis|2026-12-22",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": ["official_source", "workflow_automation"],
+        "note": "公開把 Agent 分析轉成可驗證重跑流程的完整實作方式"
+      },
+      "summary": "BCG X Cascade 會記錄 Agent 的工具呼叫與計算步驟，將已確認的分析轉成可調參數、可驗證的執行計畫；資料更新時可直接重跑，不必再次支付完整 LLM 推理成本。",
+      "from_file": "output/2026/12/22.md"
     }
   ],
   "reason_picked_schema": {
