@@ -27211,6 +27211,136 @@
       },
       "summary": "BCG X Cascade 會記錄 Agent 的工具呼叫與計算步驟，將已確認的分析轉成可調參數、可驗證的執行計畫；資料更新時可直接重跑，不必再次支付完整 LLM 推理成本。",
       "from_file": "output/2026/12/22.md"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Kimi K3.2 Flash 主打百萬 token 與低成本多模態",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "source": "Moonshot AI",
+      "company": "Moonshot AI",
+      "topic": "Kimi K3.2 Flash low-cost multimodal long-context model launch",
+      "fingerprint": "Moonshot-AI|kimi-k3-2-flash-multimodal-model-launch|2026-12-23",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "首款 Flash 模型正式上線，公布百萬 token、多模態能力、API 定價與開放權重計畫。"
+      },
+      "summary": "Moonshot AI 推出首款 Flash 模型，支援 100 萬 token、圖片與影片輸入；已在 Kimi 全系列產品上線，API 定價預告為每百萬輸入／輸出 token 0.3／1.2 美元，權重也將於近期開放。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/23.md"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "GPT-6.2 Cyber 能直接分析與修補二進位檔",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "GPT-6.2 Cyber binary analysis exploit validation and patching launch",
+      "fingerprint": "OpenAI|gpt-6-2-cyber-binary-analysis-patching|2026-12-23",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail",
+          "security_research"
+        ],
+        "note": "不同於近日 GPT-Ada 工程模型，本次是受控開放的資安模型，新增二進位與韌體漏洞分析及直接修補能力。"
+      },
+      "summary": "OpenAI 新資安模型在 ExploitBench Plus 達 82.7% 任意程式碼執行成功率，並可在沒有原始碼時分析韌體、修補 binary、驗證修補是否能被繞過；目前僅向 Daybreak Red 核准客戶開放。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/23.md"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Meta Muse Network 讓私人 Agent 彼此協調",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/amp/",
+      "source": "Meta",
+      "company": "Meta",
+      "topic": "Muse Network encrypted agent-to-agent coordination and shared spaces launch",
+      "fingerprint": "Meta|muse-network-agent-collaboration-launch|2026-12-23",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation",
+          "security_research"
+        ],
+        "note": "不同於近日 Muse Glimmer 模型，本次新增跨使用者 Agent 協作、共享空間與加密權限控制。"
+      },
+      "summary": "使用者可連接信任對象的 Muse，讓 Agent 在保留各自偏好與上下文下協調行程、專案與後續工作；對話走加密通道，使用者能即時查看並限制可分享內容。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/23.md"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "ChatGPT for Financial Services 加入公司篩選器與專用搜尋索引",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "ChatGPT for Financial Services company screener search index and financial datasets update",
+      "fingerprint": "OpenAI|chatgpt-financial-services-search-screeners-data|2026-12-23",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "finance",
+          "workflow_automation"
+        ],
+        "note": "新增金融專用搜尋索引、公司篩選器、LSEG 與 Grata 資料及跨 Office 工作歷史。"
+      },
+      "summary": "新版以 GPT-6.3 Astra 強化財務文件搜尋，新增 LSEG 共識預估與 Grata 私募公司資料，並讓 ChatGPT 與 Excel、Word、PowerPoint 共用工作歷史。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/23.md"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "OpenAI 公開前沿模型訓練的安全案例",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "OpenAI",
+      "company": "OpenAI",
+      "topic": "mandatory safety cases and redacted IM2 frontier reinforcement learning controls",
+      "fingerprint": "OpenAI|frontier-training-safety-case-im2-controls|2026-12-23",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "首次公開 IM2 訓練安全案例，並揭露全研究工作強制核准與 41 次輸出暫停紀錄。"
+      },
+      "summary": "所有涉及推論的研究工作現在都必須先有核准的 safety case；OpenAI 同時公開 IM2 強化學習訓練案例，並揭露 9 月至 11 月主線訓練曾至少 41 次暫停模型輸出。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/23.md"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Claude 3D Builds 把對話直接變成可列印模型",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "source": "Claude by Anthropic",
+      "company": "Anthropic",
+      "topic": "Claude 3D Builds conversational artifact for simulation stress testing and fabrication export",
+      "fingerprint": "Anthropic|claude-3d-builds-artifact-beta|2026-12-23",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "creative_tools",
+          "workflow_automation"
+        ],
+        "note": "相較昨日 5.6 模型發布，本次是獨立上線的 3D 設計 Artifact，新增模擬、應力測試與製作檔匯出。"
+      },
+      "summary": "新 Artifact 可從文字、照片、草圖或 CAD 檔生成 3D 物件，支援物理模擬、初步應力測試與匯出製作檔；目前向 Pro、Max、Ultra 方案開放 beta。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/23.md"
     }
   ],
   "reason_picked_schema": {
