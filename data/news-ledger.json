@@ -27341,6 +27341,133 @@
       "summary": "新 Artifact 可從文字、照片、草圖或 CAD 檔生成 3D 物件，支援物理模擬、初步應力測試與匯出製作檔；目前向 Pro、Max、Ultra 方案開放 beta。",
       "link_label": "來源",
       "from_file": "output/2026/12/23.md"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Zyphra 開源 ZONOS3-Small，一個模型包辦說、聽與理解",
+      "url": "https://www.zyphra.com/our-work/zonos3-small",
+      "source": "Zyphra",
+      "company": "Zyphra",
+      "topic": "ZONOS3-Small open-weight unified TTS ASR and audio understanding model",
+      "fingerprint": "Zyphra|zonos3-small-unified-audio-model|2026-12-24",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "Apache 2.0 開源 61B MoE，整合語音生成、辨識與理解。"
+      },
+      "summary": "這款 61B MoE 音訊語言模型每次只啟用 3.9B 參數，同時支援 TTS、ASR 與音訊理解；官方以 Apache 2.0 釋出，並在多語 ASR 排名中拿下開放模型第一。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/24.md"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Anthropic OSS Scanner 已促成修補逾 2.1 萬個漏洞",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "Anthropic",
+      "company": "Anthropic",
+      "topic": "OSS Scanner patch results accuracy metrics and GitHub advisory workflow updates",
+      "fingerprint": "Anthropic|oss-scanner-patch-results-updates|2026-12-24",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "security_research",
+          "workflow_automation"
+        ],
+        "note": "相較近期模型發布，本次首次公開 2.1 萬次修補成效與 99% 高危準確率。"
+      },
+      "summary": "594 個專案加入後，掃描器送出 85,077 份報告，其中 21,337 個問題已修補；抽樣的高危與重大發現有 99% 符合協調漏洞揭露標準。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/24.md"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "MiniMax M4 用低成本補完專業 Agent 任務",
+      "url": "https://fireworks.ai/blog/minimax-m4-agent-performance-and-cost",
+      "source": "Fireworks AI",
+      "company": "Fireworks AI / MiniMax",
+      "topic": "MiniMax M4 professional agent benchmark cost performance and model handoff study",
+      "fingerprint": "Fireworks-MiniMax|minimax-m4-agent-cost-performance-study|2026-12-24",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新增 13 項真實工作評測，量化 M4 與閉源模型交接可省 59% 成本。"
+      },
+      "summary": "Fireworks 的 13 項評測顯示，M4 是 SII 前十名中唯一的開放權重模型；先跑 M4、再把失敗題交給 GPT-6.3 Astra，可用較 Astra 單跑低 59% 的成本把解題率推到 88%。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/24.md"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Mistral 成立 Discovery 團隊，押注開放式 AI 科學研究",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Mistral AI",
+      "company": "Mistral AI",
+      "topic": "Mistral Discovery open AI science research team and institutional partnerships",
+      "fingerprint": "Mistral-AI|discovery-open-ai-science-team|2026-12-24",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "相較日前模型預覽，本次成立獨立科研團隊並啟動跨機構開放科學計畫。"
+      },
+      "summary": "這支約 12 人的跨領域團隊將與 CNRS、INRIA、CERN、ASML 等機構合作，開發量子物質、材料與科學推理工具，並承諾公開方法、資料集與思考軌跡。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/24.md"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Waymo 商業服務一年從 5 座城市擴至 15 座",
+      "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+      "source": "Waymo",
+      "company": "Waymo",
+      "topic": "Waymo 2026 commercial autonomous ride expansion and safety results",
+      "fingerprint": "Waymo|2026-commercial-scale-safety-results|2026-12-24",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "new_market",
+          "benchmark_detail"
+        ],
+        "note": "商業城市數三倍成長，並揭露每週里程、載客量與重傷事故比較。"
+      },
+      "summary": "車隊已超過 7,000 輛，每週行駛逾 700 萬英里、單週載客逾 92.5 萬趟；官方表示在 11 座營運城市中，造成重傷以上的事故比人類駕駛少 95%。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/24.md"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "OpenRouter Batch API 月處理量突破 5 億次請求",
+      "url": "https://openrouter.ai/blog/announcements/batch-api-update/",
+      "source": "OpenRouter",
+      "company": "OpenRouter",
+      "topic": "Batch API production scaling multimodal jobs callbacks and stacked prompt cache discounts",
+      "fingerprint": "OpenRouter|batch-api-production-multimodal-caching|2026-12-24",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "Batch API 新增完整生命週期管理、多模態工作與可疊加快取折扣。"
+      },
+      "summary": "新版加入簽章 callback、分頁結果、取消與刪除 API，也支援批次影像生成、語音轉文字及多模態輸入；搭配 prompt caching，官方案例成本從 19.89 美元降至 1.21 美元。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/24.md"
     }
   ],
   "reason_picked_schema": {
