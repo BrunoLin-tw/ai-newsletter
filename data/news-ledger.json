@@ -27468,6 +27468,132 @@
       "summary": "新版加入簽章 callback、分頁結果、取消與刪除 API，也支援批次影像生成、語音轉文字及多模態輸入；搭配 prompt caching，官方案例成本從 19.89 美元降至 1.21 美元。",
       "link_label": "來源",
       "from_file": "output/2026/12/24.md"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Tencent 開源 Hy4.1 Flash，12B 啟用參數撐起百萬 token",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "source": "Tencent / Hugging Face",
+      "company": "Tencent",
+      "topic": "Hy4.1 Flash open-weight multimodal MoE model with one-million-token context and computer use",
+      "fingerprint": "Tencent|hy4-1-flash-open-weight-multimodal-computer-use|2026-12-25",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "正式開源 BF16 與 INT4 權重，並揭露架構及電腦操作評測。"
+      },
+      "summary": "Hy4.1 Flash 是 220B 多模態 MoE，每個 token 約啟用 12B 參數，支援 100 萬 token；官方稱 OSWorld 2.1 成功率達 74.9%。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/25.md"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Google 用多 Agent 從 NMR 光譜反推分子結構",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "source": "Google Research",
+      "company": "Google Research",
+      "topic": "Gemini 4 Argon multi-agent molecular structure elucidation from raw NMR spectra",
+      "fingerprint": "Google-Research|gemini-agentic-nmr-molecular-structure-elucidation|2026-12-25",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "多 Agent 科學工作流在 20 個實驗題中有 19 題首選正確結構。"
+      },
+      "summary": "Gemini 4 Argon Agent 結合物理模擬、化學工具與 critic，在 20 個 NMR 實驗題中有 19 題把正確分子結構排在第一。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/25.md"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Cohere 與 Aleph Alpha 正式完成合併",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "source": "Cohere",
+      "company": "Cohere / Aleph Alpha",
+      "topic": "Cohere Aleph Alpha completed transatlantic sovereign AI business combination",
+      "fingerprint": "Cohere-Aleph-Alpha|sovereign-ai-business-combination-completed|2026-12-25",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source",
+          "new_market"
+        ],
+        "note": "先前協議已取得監管核准並正式交割，兩家公司開始整合營運。"
+      },
+      "summary": "雙方在監管核准後以 Cohere 品牌整合加拿大與德國團隊，主攻政府、金融及關鍵基礎設施所需的主權 AI 部署。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/25.md"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "SK hynix 承諾 2027 年投入 100 億美元 AI 與半導體基金",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+      "source": "Korea DART / SK hynix",
+      "company": "SK hynix",
+      "topic": "SK hynix 2027 ten-billion-dollar external AI and semiconductor fund commitment",
+      "fingerprint": "SK-hynix|2027-ai-semiconductor-fund-commitment|2026-12-25",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source",
+          "finance"
+        ],
+        "note": "董事會核准 13.4 兆韓元承諾，將於 2027 年分季投入外部基金。"
+      },
+      "summary": "SK hynix 將以現金分季投入外部管理的 AI 與半導體基金，總額 13.4 兆韓元，目標參與產業長期成長並提高投資報酬。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/25.md"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Palo Alto Networks 將收購 Terra Security",
+      "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+      "source": "Palo Alto Networks",
+      "company": "Palo Alto Networks / Terra Security",
+      "topic": "Palo Alto Networks acquisition of Terra agentic offensive security platform",
+      "fingerprint": "Palo-Alto-Networks-Terra|agentic-offensive-security-acquisition|2026-12-25",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source",
+          "security_research"
+        ],
+        "note": "Terra 的 Agent 攻防能力將整合 Cortex 與 Unit 42 形成修補閉環。"
+      },
+      "summary": "Terra 的 Agent 群能在多種企業環境持續模擬真實攻擊；交易完成後將與 Cortex 和 Unit 42 整合漏洞驗證、虛擬修補及複測。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/25.md"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Factory 收購 Composite，讓 Coding Agent 跨出程式碼庫",
+      "url": "https://factory.com/news/composite",
+      "source": "Factory",
+      "company": "Factory / Composite",
+      "topic": "Factory acquisition of Composite computer-use browser agent for Droid coding workflows",
+      "fingerprint": "Factory-Composite|computer-use-browser-agent-acquisition|2026-12-25",
+      "section": "tools",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "收購把瀏覽器 computer-use 能力接入 Droid 的除錯與驗證流程。"
+      },
+      "summary": "Composite 的 computer-use harness 能操作沒有 API 的工具；加入 Factory 後，Droid 可在瀏覽器重現問題，再回到程式碼修復並驗證。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/25.md"
     }
   ],
   "reason_picked_schema": {
