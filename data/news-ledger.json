@@ -27594,6 +27594,105 @@
       "summary": "Composite 的 computer-use harness 能操作沒有 API 的工具；加入 Factory 後，Droid 可在瀏覽器重現問題，再回到程式碼修復並驗證。",
       "link_label": "來源",
       "from_file": "output/2026/12/25.md"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Chatporteur 在 48 GB Mac 試跑 422B Mistral 5 Flash",
+      "url": "https://news.ycombinator.com/item?id=51054669",
+      "source": "Chatporteur 作者",
+      "company": "Chatporteur",
+      "topic": "Mistral 5 Nano and Flash local inference showcase using Swift Metal and SSD expert streaming",
+      "fingerprint": "Chatporteur|mistral-5-local-inference-showcase|2026-12-26",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "benchmark_detail"
+        ],
+        "note": "作者公開 48 GB Mac 的實測與 SSD 串流設計。"
+      },
+      "summary": "開發者展示用 Swift 和 Metal 在 48 GB Mac 本機跑 Mistral 5：95B Nano 約 58 token/s；422B Flash 靠 SSD 按需載入專家權重，約 8.7 token/s。數字來自作者自測。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/26.md"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "RickshawBench 用盲投比較 AI 的 3D 建模成果",
+      "url": "https://news.ycombinator.com/item?id=51054664",
+      "source": "RickshawBench 作者",
+      "company": "RickshawBench",
+      "topic": "RickshawBench public blind-vote LLM 3D asset comparison using Three.js and Blender",
+      "fingerprint": "RickshawBench|3d-asset-blind-vote-benchmark|2026-12-26",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "benchmark_detail"
+        ],
+        "note": "作者公開可盲投的 3D 建模比較及測試工具。"
+      },
+      "summary": "作者以相同提示和工具比較 10 個模型，收錄 120 件生成的人力車作品；測試分為只用 Three.js 和可用 Blender 的條件，排名依盲投結果，不代表通用 3D 能力。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/26.md"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "台灣大收購精誠後，將整合算力、網路與企業 AI 服務",
+      "url": "https://money.udn.com/money/story/5612/9962833",
+      "source": "經濟日報",
+      "company": "台灣大哥大 / 精誠資訊",
+      "topic": "Taiwan Mobile post-acquisition Systex enterprise AI integration and cross-border strategy",
+      "fingerprint": "台灣大哥大 / 精誠資訊|systex-post-acquisition-enterprise-ai-integration|2026-12-26",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [],
+        "note": "當日原採報導交代收購完成後的 AI 整合方向。"
+      },
+      "summary": "台灣大董事長蔡明忠表示，完成公開收購後，將結合自有算力與全光網路，以及精誠的企業資訊服務。雙方已合作推出近 50 項企業方案，接下來將深化 AI 整合與跨境服務。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/26.md"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Atlas Library 更新離線 AI 問答，朗讀會跟著回覆語言切換",
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "source": "Atlas Library App Store",
+      "company": "Atlas Library",
+      "topic": "Atlas Library 1.4.9 language-aware offline answer read-aloud and on-device Gemma management",
+      "fingerprint": "Atlas Library|atlas-library-1-4-9-offline-ai|2026-12-26",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "1.4.9 新增依回覆語言選擇本機朗讀音色。"
+      },
+      "summary": "1.4.9 依回答語言選擇裝置上的朗讀音色，也改善選裝 Gemma 模型的管理。下載資料後，支援的裝置可離線搜尋英文維基百科並用本機模型問答。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/26.md"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Microsprite 讓 AI 畫出可逐格修改的像素動畫",
+      "url": "https://microsprite.com/",
+      "source": "Microsprite",
+      "company": "Microsprite",
+      "topic": "Microsprite browser pixel art editor public demo with hosted MCP and game engine sprite export",
+      "fingerprint": "Microsprite|pixel-art-mcp-public-showcase|2026-12-26",
+      "section": "tools",
+      "reason_picked": {
+        "code": "partnership_or_integration",
+        "secondary": [
+          "official_source",
+          "creative_tools"
+        ],
+        "note": "作者公開展示 AI 草圖與逐格編輯的整合。"
+      },
+      "summary": "作者公開展示瀏覽器像素編輯器：授權後，Claude 或 ChatGPT 可透過 MCP 把草稿畫進帳號，再手動調圖層和影格，最後匯出 GIF 或供 Godot、Phaser 使用的素材。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/26.md"
     }
   ],
   "reason_picked_schema": {
