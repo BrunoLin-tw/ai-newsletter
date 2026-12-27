@@ -27693,6 +27693,106 @@
       "summary": "作者公開展示瀏覽器像素編輯器：授權後，Claude 或 ChatGPT 可透過 MCP 把草稿畫進帳號，再手動調圖層和影格，最後匯出 GIF 或供 Godot、Phaser 使用的素材。",
       "link_label": "來源",
       "from_file": "output/2026/12/26.md"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "llama.cpp 修正 MoE 快取配置過早放棄的問題",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "source": "llama.cpp GitHub",
+      "company": "ggml-org",
+      "topic": "llama.cpp b13725 MoE cache auto-fit retry fix",
+      "fingerprint": "ggml-org|moe-cache-fit-retry-b13725|2026-12-27",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "此次修正的是既有 MoE 快取的自動配置重試，不是新模型。"
+      },
+      "summary": "b13725 更新讓自動配置在顯示記憶體吃緊時繼續縮減快取並重試，而不是太早放棄。對用多張 GPU 跑大型 MoE 模型的人，這修補的是開機載入時的配置問題，不是推論加速宣稱。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/27.md"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "d1 Omni 2B 讓語音助理分辨插話和一句「嗯」",
+      "url": "https://huggingface.co/protodotdesign/d1-Omni-2B-Turn-Detection",
+      "source": "ProtoDot Design 模型卡",
+      "company": "ProtoDot Design",
+      "topic": "d1 Omni 2B research turn detector BF16 and INT8 checkpoint release",
+      "fingerprint": "ProtoDot Design|d1-omni-turn-detection|2026-12-27",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "首次釋出專用對話輪替分類器與測試結果。"
+      },
+      "summary": "這個以 Liquid AI 模型微調的分類器每 320 毫秒更新一次，區分真正插話、簡短附和與說完等八種狀態。作者提供 BF16 與 INT8 權重，限申請後作個人非商業研究。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/27.md"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "螞蟻為 0.8B 多模態合併模型釋出官方 GGUF",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-General-10in1-GGUF",
+      "source": "inclusionAI 模型卡",
+      "company": "inclusionAI",
+      "topic": "Official calibrated Uni-Merge Qwen3.5 0.8B 10in1 GGUF and vision projectors availability",
+      "fingerprint": "inclusionAI|unimerge-08b-calibrated-gguf|2026-12-27",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "當日新增官方校準權重與視覺投影檔，並非重報原版模型。"
+      },
+      "summary": "inclusionAI 將融合十個專家模型的 0.8B 模型打包成多種 GGUF 精度；建議的 Q4_K_M 權重約 582 MiB，圖像輸入另需約 196 MiB 的 F16 投影檔。量化時保留部分 Gated DeltaNet 權重為 BF16。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/27.md"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "DeepSeek Harness 0.4.0 首個候選版擴充 MCP 匯入",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+      "source": "DeepSeek GitHub",
+      "company": "DeepSeek",
+      "topic": "DeepSeek Harness 0.4.0 first release candidate and cross-client MCP config imports",
+      "fingerprint": "DeepSeek|harness-040-rc1|2026-12-27",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "首個 0.4.0 候選版，與近期 DeepSeek 儲存系統更新不同。"
+      },
+      "summary": "這個測試版可從 Kimi Code、ZCode 與 Antigravity 匯入 MCP 伺服器設定，也把電腦操作指引改為需要時才載入。相較 0.3.0 系列，這版也整合了可搜尋工具呼叫內容的會話全文搜尋。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/27.md"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Kinmotion 讓 AI 助手在本機做動態設計",
+      "url": "https://github.com/chriskinmadelab/kinmotion/releases/tag/v0.1.0",
+      "source": "Kinmotion GitHub",
+      "company": "Kinmotion",
+      "topic": "Kinmotion 0.1.0 Signal release with local Node motion design renderer and agent skill",
+      "fingerprint": "Kinmotion|kinmotion-signal-010|2026-12-27",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "首版提供本機渲染器、代理技能與可重建範例。"
+      },
+      "summary": "首版把 Node.js 渲染器和可重用的代理技能放在一起，範例 Signal 提供橫式、方形與直式畫面，並附可重建的來源包。專案採 MIT 授權，作者已在 Windows x64 測試。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/27.md"
     }
   ],
   "reason_picked_schema": {
