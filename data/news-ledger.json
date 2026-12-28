@@ -27793,6 +27793,109 @@
       "summary": "首版把 Node.js 渲染器和可重用的代理技能放在一起，範例 Signal 提供橫式、方形與直式畫面，並附可重建的來源包。專案採 MIT 授權，作者已在 Windows x64 測試。",
       "link_label": "來源",
       "from_file": "output/2026/12/27.md"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Pebble 1.5 用不到一億參數處理文字與圖片",
+      "url": "https://huggingface.co/basically-ai/Pebble-1.5",
+      "source": "basically AI · Hugging Face",
+      "company": "basically AI",
+      "topic": "Pebble 1.5 Apache-licensed GRU GQA small multimodal model weights release",
+      "fingerprint": "basically AI|pebble-15-975m-multimodal|2026-12-28",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "首度公開第二代模型的權重、架構與自測結果。"
+      },
+      "summary": "模型有 9,751 萬參數、權重約 198 MB，支援英、德、中文文字與圖片輸入，可在 CPU 或 GPU 本機執行。作者把它定位為實驗模型，設定的 128K 上下文尚未驗證。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/28.md"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "llama.cpp 加快 top-k 取樣，省掉全詞彙轉換",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+      "source": "llama.cpp · GitHub",
+      "company": "ggml-org",
+      "topic": "llama.cpp b13735 fast top-k candidate selection directly from logits",
+      "fingerprint": "ggml-org|llamacpp-b13735-top-k-logits|2026-12-28",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "同專案上期是 MoE 快取配置修正，這次是獨立的取樣效能改進。"
+      },
+      "summary": "b13735 在 top-k 排在第一個取樣步驟時，可直接從 logits 挑出候選。發布說明的單項測試從每個位置 486 降到 105 微秒；這是取樣耗時，不是整體生成速度。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/28.md"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "川普改口不簽 AI 晶片出口管制法案，也不否決",
+      "url": "https://www.wcax.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+      "source": "美聯社（WCAX 刊載）",
+      "company": "美國政府",
+      "topic": "US AI chip export controls modernization act president declines signature but allows enactment",
+      "fingerprint": "美國政府|export-controls-modernization-no-signature|2026-12-28",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [],
+        "note": "新進展是總統從承諾簽署改為不簽也不否決，而非重報國會表決。"
+      },
+      "summary": "川普表示不會簽署國會一致通過的法案，但會讓它繼續生效。美聯社報導，法案預計於 1 月 1 日在未獲總統簽署的情況下成為法律，對先進晶片出口增設要求。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/28.md"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "LobeHub 桌面預覽版讓 Codex 登入可跨雲端機器使用",
+      "url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.3",
+      "source": "LobeHub · GitHub",
+      "company": "LobeHub",
+      "topic": "LobeHub desktop canary cross-cloud Codex sign-in and agent skill controls",
+      "fingerprint": "LobeHub|lobehub-2313-canary3-codex-cloud-signin|2026-12-28",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "workflow_automation"
+        ],
+        "note": "預覽版新增跨雲端機器的 Codex 登入，並細化代理技能設定。"
+      },
+      "summary": "v2.3.13-canary.3 讓使用者登入一次，就能在不同雲端機器上使用 Codex；也能按代理停用部署方提供的技能。這是桌面預覽版，還不是穩定版。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/28.md"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "CorridorKey Facecam Alpha 用小模型替 OBS 綠幕去背",
+      "url": "https://huggingface.co/mantelmoritz/CorridorKey-Facecam-Alpha",
+      "source": "Moritz Mantel · Hugging Face",
+      "company": "Moritz Mantel",
+      "topic": "CorridorKey Facecam Alpha v1 lightweight OBS green screen matting weights release",
+      "fingerprint": "Moritz Mantel|corridorkey-facecam-alpha-v1|2026-12-28",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "creative_tools",
+          "benchmark_detail"
+        ],
+        "note": "作者上架首版權重、測試資料與 OBS 濾鏡的量測結果。"
+      },
+      "summary": "模型約 10.7 萬參數，可逐幀產生透明度遮罩。作者以 RTX 5070 Ti 測得 1080p60 濾鏡處理中位數為每幀 2.18 毫秒，不含 OBS 渲染和編碼；細髮仍可能閃爍。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/28.md"
     }
   ],
   "reason_picked_schema": {
