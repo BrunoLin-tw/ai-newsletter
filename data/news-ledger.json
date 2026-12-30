@@ -28017,6 +28017,124 @@
       "summary": "代理正在工作時，可以追加指令調整方向，不必從頭來過；也能排入最多三項後續任務，關掉分頁照樣會依序啟動。新專案首次執行不支援這兩項功能。",
       "link_label": "來源",
       "from_file": "output/2026/12/29.md"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "MiniCPM-o 5.5 開放權重，可在本機部署",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "source": "OpenBMB · GitHub",
+      "company": "OpenBMB",
+      "topic": "MiniCPM-o 5.5 downloadable full-duplex weights",
+      "fingerprint": "OpenBMB|minicpm-o-5-5-open-weights|2026-12-29",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "原先只開放 API，這次可下載權重並自行部署。"
+      },
+      "summary": "模型共 350 億參數，每個 token 約啟用 30 億，可一邊接收即時影音，一邊說話或呼叫工具。這次公開 BF16 與 GGUF 等權重，不必再依賴託管 API。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/30.md"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "慕尼黑數位孿生將開放一萬個自駕測試情境",
+      "url": "https://www.prnewswire.com/news-releases/tum-and-simforge-to-open-source-munich-digital-twin-and-10-000-autonomous-driving-scenarios-built-on-nvidia-open-models-and-libraries-302975808.html",
+      "source": "SimForge · PR Newswire",
+      "company": "SimForge",
+      "topic": "Munich digital twin and autonomous driving scenario dataset release plan",
+      "fingerprint": "SimForge|munich-digital-twin-driving-scenarios|2026-12-29",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "distribution_expansion",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "將真實路測紀錄轉成其他團隊可重跑的測試。"
+      },
+      "summary": "慕尼黑工業大學與 SimForge 宣布將開放高精地圖及一萬個自駕測試情境，讓研究者用同一場景比較模型。團隊報告微調後肇責碰撞率下降 79.2%，這是閉環模擬結果，不是實車上路成績。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/30.md"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "美國眾院委員會排定 AI 聽證會，五家科技公司執行長將出席",
+      "url": "https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0",
+      "source": "美聯社",
+      "company": "U.S. House Energy and Commerce Committee",
+      "topic": "US House Energy and Commerce committee February 9 AI executive hearing",
+      "fingerprint": "U.S. House Energy and Commerce Committee|house-ai-ceos-february-hearing|2026-12-29",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "policy_or_regulatory_change",
+        "secondary": [],
+        "note": "這次新增具體聽證日期及證人名單，並非新法通過。"
+      },
+      "summary": "據美聯社引述候任主席 Frank Pallone，聽證會排在 2027 年 2 月 9 日，預定出席者來自 Anthropic、Google、Meta、OpenAI 和 SpaceX。焦點是國會如何監管 AI。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/30.md"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Quanome 規劃在美國兩座資料中心部署 64 台 GPU 伺服器",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428173/0/en/quanome-advances-plans-for-scalable-multi-site-data-center-access-in-florida-and-massachusetts-to-support-over-300-million-in-contracted-and-proposed-ai-computing-demand.html",
+      "source": "Quanome · GlobeNewswire",
+      "company": "Quanome",
+      "topic": "Quanome Florida and Massachusetts initial GPU server deployment plan",
+      "fingerprint": "Quanome|quanome-two-us-data-centers|2026-12-29",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "公布既有算力訂單對應的兩處部署地點。"
+      },
+      "summary": "公司計畫最快於 2027 年 1 月底開始部署，仍取決於設備交付。公告提到的逾 3 億美元包含一份不具約束力的意向書，不能全數視為已簽約營收。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/30.md"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Qwen Code 更新：MCP 斷線可自動重連",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "source": "Qwen · GitHub",
+      "company": "Qwen",
+      "topic": "Qwen Code 0.34.0 MCP automatic reconnect and desktop tray task center",
+      "fingerprint": "Qwen|qwen-code-0-34-mcp-reconnect|2026-12-29",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "新版可恢復斷線前的工具與事件訂閱。"
+      },
+      "summary": "v0.34.0 在 qwen serve 與 ACP 工作階段可自動重連 MCP 伺服器，恢復工具和事件訂閱。桌面版也能從系統匣查看背景服務與執行中的任務。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/30.md"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Diffusers 可用一條指令提供 HTTP 影像生成服務",
+      "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
+      "source": "Hugging Face · GitHub",
+      "company": "Hugging Face",
+      "topic": "Diffusers 0.44.0 experimental HTTP serving and Ideogram 4.6 dev support",
+      "fingerprint": "Hugging Face|diffusers-0-44-http-serving|2026-12-29",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "不用自行撰寫 HTTP 包裝層即可試跑生成服務。"
+      },
+      "summary": "v0.44.0 新增實驗性的 diffusers serve，可查看生成進度並下載結果，也加入能用參考圖編輯影像的 Ideogram 4.6 dev。服務預設只在本機監聽，未內建身分驗證。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/30.md"
     }
   ],
   "reason_picked_schema": {
