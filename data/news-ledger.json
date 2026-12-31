@@ -28135,6 +28135,104 @@
       "summary": "v0.44.0 新增實驗性的 diffusers serve，可查看生成進度並下載結果，也加入能用參考圖編輯影像的 Ideogram 4.6 dev。服務預設只在本機監聽，未內建身分驗證。",
       "link_label": "來源",
       "from_file": "output/2026/12/30.md"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "llama.cpp 為 HY4 Flash 加入原生推測解碼",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
+      "source": "llama.cpp · GitHub",
+      "company": "llama.cpp",
+      "topic": "HY4 Flash DFly2 and HY4.1 Flash DFly2.1 speculative decoding support",
+      "fingerprint": "llama.cpp|hy4-native-dfly-drafting|2026-12-31",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "不同於先前的 MoE 快取與 top-k 更新，這次是新增 HY4 系列專用的推測解碼。"
+      },
+      "summary": "b13841 支援 HY4 Flash 的 DFly2 與 HY4.1 Flash 的 DFly2.1，讓草稿模型一次提出多個 token，再由主模型驗證。這版也加入草稿權重轉為 GGUF 的選項。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/31.md"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "AWS 把推論配置壓測搬進 HyperPod 叢集",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS",
+      "topic": "SageMaker HyperPod in-cluster inference configuration benchmarking and Kubernetes manifests",
+      "fingerprint": "AWS|sagemaker-hyperpod-in-cluster-inference-recommendations|2026-12-31",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source",
+          "benchmark_detail"
+        ],
+        "note": "新功能可在客戶的 HyperPod 叢集實測，不只在 SageMaker 代管資源上測。"
+      },
+      "summary": "SageMaker 現在能在客戶的 HyperPod 叢集加開測試節點，用指定的流量型態比較延遲與吞吐量，輸出排名及對應的 Kubernetes 部署檔。團隊仍須自行套用選定配置。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/31.md"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Domyn 據報領銜義大利競標歐盟 AI 算力中心",
+      "url": "https://www.aol.com/articles/domyn-leads-italys-bid-host-203245000.html",
+      "source": "Reuters · AOL",
+      "company": "Domyn",
+      "topic": "Domyn leads Italy's EU AI gigafactory tender submission",
+      "fingerprint": "Domyn|domyn-italy-eu-ai-gigafactory-bid|2026-12-31",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [],
+        "note": "歐盟證實收到義大利投標，路透首手報導指出改由 Domyn 領銜。"
+      },
+      "summary": "路透引述知情人士指出，Domyn 已代表義大利提交投標。歐盟執委會證實共收到來自四國的五份申請；目前仍是競標，並未定案。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/31.md"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "馬斯克稱 SpaceX 與 Tesla 已恢復 Claude 存取",
+      "url": "https://www.marketscreener.com/news/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute-ce7959d8d08ff324",
+      "source": "Reuters · MarketScreener",
+      "company": "SpaceX",
+      "topic": "Musk response and Claude access restoration after reported Grok training dispute",
+      "fingerprint": "SpaceX|claude-access-restored-after-grok-training-report|2026-12-31",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [],
+        "note": "路透記錄馬斯克對 Claude 存取中斷與恢復的公開回應。"
+      },
+      "summary": "《紐約時報》報導 SpaceX 工程師曾用 Claude 的輸出訓練 Grok。馬斯克回應稱，他因資料權屬爭議暫停兩家公司的 Claude 存取，數日內已恢復；Anthropic 未回覆路透的置評請求。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/31.md"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Repo Bankroll 用提交紀錄估算 AI 寫程式的 token 帳單",
+      "url": "https://github.com/ibdafna/repobankroll",
+      "source": "Repo Bankroll · GitHub",
+      "company": "Repo Bankroll",
+      "topic": "Public Repo Bankroll GitHub repository AI coding token cost estimator",
+      "fingerprint": "Repo Bankroll|repo-bankroll-show-hn-token-cost-estimator|2026-12-31",
+      "section": "tools",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source",
+          "developer_tools"
+        ],
+        "note": "公開工具及估算方法，並把估算值和實付費用分開。"
+      },
+      "summary": "貼上 GitHub 儲存庫網址，工具會依提交紀錄推估 AI 協作所用的 token，再依模型牌價換算成本。未標記的提交也可能被估入，結果只能看量級，不能當成實際帳單。",
+      "link_label": "來源",
+      "from_file": "output/2026/12/31.md"
     }
   ],
   "reason_picked_schema": {
