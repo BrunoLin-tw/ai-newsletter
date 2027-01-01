@@ -28233,6 +28233,101 @@
       "summary": "貼上 GitHub 儲存庫網址，工具會依提交紀錄推估 AI 協作所用的 token，再依模型牌價換算成本。未標記的提交也可能被估入，結果只能看量級，不能當成實際帳單。",
       "link_label": "來源",
       "from_file": "output/2026/12/31.md"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "River AI 收緊 River-1-Base 的下游模型命名條件",
+      "url": "https://huggingface.co/riverai-org/River-1-Base/raw/ddbd2d063c14c2d8f905eba3088f02e3214776cc/LICENSE",
+      "source": "River AI",
+      "company": "River AI",
+      "topic": "River-1 Base release-day license revision extending the River-1 naming prefix to models trained on outputs",
+      "fingerprint": "river-ai|river-1-base-license-revision|2027-01-01",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "pricing_or_packaging_change",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "台北時間凌晨修訂授權，把命名條件擴及使用模型輸出的下游模型。"
+      },
+      "summary": "River AI 為 2.66 兆參數的開放權重基礎模型修訂授權：用 River-1 的模型材料或輸出來訓練、微調其他模型時，新模型名稱必須以 River-1 開頭，不限於對外發布的模型。",
+      "from_file": "output/2027/01/01.md"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Maniformer 揭露 RoboColiseum II 的 3D 模擬資產來源",
+      "url": "https://www.prnewswire.com/news-releases/maniformer-supplies-simulation-assets-behind-robocoliseum-ii-the-benchmark-used-in-gpt-adas-58-4-robotics-score-302976391.html",
+      "source": "Maniformer",
+      "company": "Maniformer",
+      "topic": "Maniformer confirms supplying RoboColiseum II robot evaluation simulation assets",
+      "fingerprint": "maniformer|robocoliseum-ii-simulation-assets|2027-01-01",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "material_followup",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "新增的是評測所用物件與場景的供應商資訊，不是重報 GPT-Ada 舊分數。"
+      },
+      "summary": "Maniformer 首度在這份公告中確認，它為具身 AI 評測提供 3D 物件與場景。RoboColiseum II 涵蓋 50 項操作任務，包括摺布與插充電線，也測試模型能否在不同機器人上完成同一任務。",
+      "from_file": "output/2027/01/01.md"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Grok 5 正式公布封閉測試與 API 費率",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "SpaceX Super Intelligence",
+      "company": "SpaceX Super Intelligence",
+      "topic": "Grok 5 official closed beta announcement, architecture and API pricing",
+      "fingerprint": "spacex-super-intelligence|grok-5-closed-beta-pricing|2027-01-01",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "正式公告新增申請管道、模型架構和 API 費率，與前一期 Claude 存取爭議不同。"
+      },
+      "summary": "SpaceX Super Intelligence 公布 1.8 兆參數的循環式 Transformer，主要面向程式與工程工作。封測期間 API 費率減半，尚未公布全面開放日期。",
+      "from_file": "output/2027/01/01.md"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Metech 宣布完成美國資料中心 AI 設備交易",
+      "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/metech-group-inc.-enters-top-tier-ai-data-center-supply-chain-1567753",
+      "source": "Metech Group",
+      "company": "Metech Group",
+      "topic": "METech Recycling completed AI computing equipment sale to a US data center customer",
+      "fingerprint": "metech-group|us-ai-datacenter-equipment-sale|2027-01-01",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "real_world_deployment",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "公告確認交易已完成，而非僅有部署意向。"
+      },
+      "summary": "IT 設備處置業者 Metech 表示，子公司已向一家美國資料中心客戶售出 AI 運算設備。公司未披露買家、設備規格或交易金額。",
+      "from_file": "output/2027/01/01.md"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "OpenAI 停用 Codex 桌面版的 Git 差異分析回傳",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "source": "OpenAI／Thibault Sottiaux",
+      "company": "OpenAI",
+      "topic": "OpenAI disables Codex desktop Git diff telemetry and discards new events server-side",
+      "fingerprint": "openai|codex-desktop-git-diff-analytics-disabled|2027-01-01",
+      "section": "tools",
+      "reason_picked": {
+        "code": "security_or_incident",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "Codex 負責人在台北時間凌晨確認已停用功能並部署伺服器端修正。"
+      },
+      "summary": "Codex 負責人確認，桌面版曾在關閉使用分析時仍傳送本機程式碼差異，現已停用相關功能，伺服器也會丟棄這類事件。OpenAI 表示已著手刪除誤收資料，尚未確認全部刪除。",
+      "from_file": "output/2027/01/01.md"
     }
   ],
   "reason_picked_schema": {
