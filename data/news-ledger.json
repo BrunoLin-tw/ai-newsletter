@@ -28328,6 +28328,101 @@
       },
       "summary": "Codex 負責人確認，桌面版曾在關閉使用分析時仍傳送本機程式碼差異，現已停用相關功能，伺服器也會丟棄這類事件。OpenAI 表示已著手刪除誤收資料，尚未確認全部刪除。",
       "from_file": "output/2027/01/01.md"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Arcee 釋出 Neo 雙模型，Flash 重跑中間 24 層",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "source": "Arcee AI",
+      "company": "Arcee AI",
+      "topic": "Arcee Neo-Flash-Base and Neo-Lite-Base open weight release",
+      "fingerprint": "arcee-ai|neo-base-models-open-weights|2027-01-02",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "official_launch",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "正式開放兩個基礎模型權重，公開循環層設計。"
+      },
+      "summary": "Arcee 開放 4,260 億參數的 Neo-Flash-Base 和 2,060 億參數的 Neo-Lite-Base 權重；Flash 讓每個 token 三次通過中間 24 層，以相同權重把有效深度從 48 層提高到 96 層。兩款都還沒做指令微調。",
+      "from_file": "output/2027/01/02.md"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "llama.cpp 修正聊天模板的多位元組字元處理",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+      "source": "llama.cpp GitHub Releases",
+      "company": "ggml-org",
+      "topic": "llama.cpp b13888 Jinja UTF-8 character semantics",
+      "fingerprint": "ggml-org|llamacpp-b13888-jinja-utf8|2027-01-02",
+      "section": "hard-tech",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "不同於上次的推測解碼，這次修的是模板字串處理。"
+      },
+      "summary": "預覽版 b13888 把 Jinja 模板的字串長度、索引、切片和迴圈改成按字元計算，不再按位元組計算，修正多位元組文字在模板裡可能被切錯的問題。",
+      "from_file": "output/2027/01/02.md"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Anthropic 證實誤傳 Claude 對話標題給防詐供應商",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "Claude Help Center",
+      "company": "Anthropic",
+      "topic": "Anthropic confirms Claude title and limited location sharing with Sift",
+      "fingerprint": "anthropic|claude-sift-title-and-location-disclosure|2027-01-02",
+      "section": "big-tech",
+      "reason_picked": {
+        "code": "security_or_incident",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "Anthropic 首度在支援頁確認 Sift 誤傳的資料與範圍。"
+      },
+      "summary": "Anthropic 表示，部分 Claude 對話、專案和成品的標題被誤傳給 Sift；某些曾授權定位的行動用戶也可能受到影響。公司說未傳送完整對話，Sift 正配合刪除相關資料。",
+      "from_file": "output/2027/01/02.md"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Hermes Agent 1.1.3 預設在本機轉錄語音",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "source": "Nous Research GitHub Releases",
+      "company": "Nous Research",
+      "topic": "Hermes Agent 1.1.3 stable release with local TinyASR",
+      "fingerprint": "nous-research|hermes-agent-v113-local-tinyasr|2027-01-02",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "穩定版把本機語音辨識設為預設。"
+      },
+      "summary": "新版預設改用本機 TinyASR，能辨識 75 種語言，只下載當前語言所需的模型，約 35 MB。已手動指定語音引擎的使用者不會被切換。",
+      "from_file": "output/2027/01/02.md"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "OpenCode 的 Rust 終端預覽版可直接顯示生成工具呼叫",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
+      "source": "OpenCode GitHub Releases",
+      "company": "Anomaly Innovations",
+      "topic": "OpenCode native Rust terminal preview 12 tool call rendering",
+      "fingerprint": "opencode|native-preview-12-tool-call-rendering|2027-01-02",
+      "section": "tools",
+      "reason_picked": {
+        "code": "major_feature_update",
+        "secondary": [
+          "official_source"
+        ],
+        "note": "Rust 預覽版讓多種模型工具呼叫在終端直接可見。"
+      },
+      "summary": "opencode-native 預覽版 12 能在終端介面顯示文字、圖片、影片生成與分類工具的呼叫，也改善了登入流程。隨附伺服器仍是 OpenCode 2.7.0。",
+      "from_file": "output/2027/01/02.md"
     }
   ],
   "reason_picked_schema": {
